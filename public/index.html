@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gunjan: chant a shloka with Gannu</title>
+<meta name="description" content="Gannu the elephant teaches children a shloka, listens to them chant, and brings every word to life.">
+<meta name="theme-color" content="#1b1b58">
+<link rel="stylesheet" href="/css/app.css">
+<script type="module" src="/js/main.js"></script>
+</head>
+<body data-view="home">
+<div id="scene" aria-hidden="true"></div>
+<header>
+  <button id="home" class="quiet" type="button"></button>
+  <ol id="mala" aria-label="Progress"></ol>
+  <button id="lang" class="quiet" type="button"></button>
+</header>
+<main>
+  <section id="welcome">
+    <h1 lang="hi">गुंजन</h1>
+    <p id="tagline"></p>
+    <button id="begin" class="big" type="button"></button>
+    <p id="parents"></p>
+  </section>
+  <section id="lesson">
+    <p id="caption" aria-live="polite"></p>
+    <div id="words"></div>
+    <div id="controls">
+      <button id="again" class="side" type="button"></button>
+      <button id="mic" type="button"><span class="ring"></span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="5" width="14" height="24" rx="7"/><path d="M10 23a14 14 0 0 0 28 0M24 37v6"/></svg></button>
+      <button id="skip" class="side" type="button"></button>
+    </div>
+  </section>
+  <section id="finish">
+    <h2 id="done"></h2>
+    <div id="practise"></div>
+    <div class="row"><button id="mine" class="big" type="button"></button><button id="ask" class="big alt" type="button"></button><button id="restart" class="big alt" type="button"></button></div>
+    <p id="answer" aria-live="polite"></p>
+  </section>
+</main>
+</body>
+</html>
