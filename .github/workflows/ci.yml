@@ -1,0 +1,33 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        node: [20, 24]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t gunjan .
+      - name: Start it and ask if it is healthy
+        run: |
+          docker run -d --name gunjan -p 4321:4321 -e SARVAM_API_KEY=not-a-real-key gunjan
+          curl --fail --silent --retry 10 --retry-all-errors --retry-delay 1 http://localhost:4321/api/health
+          docker stop gunjan
+          test "$(docker inspect -f '{{.State.ExitCode}}' gunjan)" = 0
