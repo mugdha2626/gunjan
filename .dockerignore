@@ -1,0 +1,7 @@
+# Send only what the image needs. This keeps keys and voice samples out.
+*
+!package.json
+!src
+!public
+**/.DS_Store
+**/.env*

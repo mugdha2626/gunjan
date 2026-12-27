@@ -1,0 +1,14 @@
+{
+  "name": "gunjan",
+  "version": "0.1.0",
+  "description": "A children's shloka teacher that listens, corrects gently, and brings each word to life. Built on Sarvam AI.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "start": "node src/server/index.mjs",
+    "test": "node --test",
+    "audio": "node scripts/build-audio.mjs",
+    "audio:check": "node scripts/verify-audio.mjs"
+  }
+}
