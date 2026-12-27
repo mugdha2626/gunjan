@@ -1,0 +1,1458 @@
+{
+ "spent": 26.48,
+ "clips": {
+  "tune/correct/line-0/ritu": {
+   "recipe": "1f265d0ebf9a",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/correct/line-0/ritu+pitch": {
+   "recipe": "f09bec6a1d11",
+   "sa": "वक्रतुण्डमहाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/correct/line-0/ritu+fast": {
+   "recipe": "5c4995dc9fc3",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "sa": "वक्रतुण्ड महाकाय",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/correct/line-0/ritu+quiet": {
+   "recipe": "38c3d96bc242",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/correct/line-1/ritu": {
+   "recipe": "b9ea01bae10c",
+   "sa": "सूर्यकोटि समप्रभ",
+   "kn": "ಸೂರ್ಯ ಕೋಟಿ ಸಮಪ್ರಭ",
+   "te": "సూర్య కోటి సమప్రభ"
+  },
+  "tune/correct/line-1/ritu+slow": {
+   "recipe": "77ffbfa14d03",
+   "kn": "ಸೂರ್ಯ ಕೋಟಿ ಸಮಪ್ರಭ",
+   "sa": "सूर्यकोटि समप्रभ",
+   "te": "సూర్య కోటి సమప్రభ"
+  },
+  "tune/correct/line-1/ritu+noise": {
+   "recipe": "da4bdda87c0d",
+   "kn": "ಸೂರ್ಯ ಕೋಟಿ ಸಮಪ್ರಭ",
+   "sa": "सूर्यकोटि समप्रभ",
+   "te": "సూర్య కోటి సమప్రభ."
+  },
+  "tune/correct/line-1/ritu+lead": {
+   "recipe": "6cb0c4adbc94",
+   "sa": "सूर्यकोटि समप्रभ",
+   "kn": "ಸೂರ್ಯ ಕೋಟಿ ಸಮಪ್ರಭ",
+   "te": "సూర్య కోటి సమప్రభ"
+  },
+  "tune/correct/line-2/ritu": {
+   "recipe": "f02b1b4a982c",
+   "sa": "निर्विघ्नं कुरु मे देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "tune/correct/line-2/ritu+pitch": {
+   "recipe": "e3768b1559cb",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "tune/correct/line-2/ritu+fast": {
+   "recipe": "abc8d200ac3d",
+   "sa": "निर्विघ्नं कुरु मे देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "tune/correct/line-2/ritu+quiet": {
+   "recipe": "49961169836a",
+   "sa": "निर्विघ्नं कुरु मे देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "tune/correct/line-3/ritu": {
+   "recipe": "67782c50fd49",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "tune/correct/line-3/ritu+slow": {
+   "recipe": "837dfad18a47",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "tune/correct/line-3/ritu+noise": {
+   "recipe": "bf3e968b1ecb",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಶು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేశు సర్వదా"
+  },
+  "tune/correct/line-3/ritu+lead": {
+   "recipe": "52138d9ceee5",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "tune/correct/full/ritu": {
+   "recipe": "f80456909fff",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटिसमप्रभ निर्विघ्नं कुरु मे देवा सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "tune/correct/full/ritu+slow": {
+   "recipe": "08347cba47e7",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटिसमप्रभा निर्विघ्नं कुरु मे देवा सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕೂರು ಮೇ ದೇವ ಸರ್ವಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "tune/correct/full/ritu+noise": {
+   "recipe": "2c2392422c44",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटि समप्रभ निर्विघ्नं कुरु मे देवा सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కురు మే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "tune/correct/full/ritu+lead": {
+   "recipe": "49b1aec9652e",
+   "sa": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देवा सर्वकार्येषु सर्वदा।",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "tune/correct/word-vakratunda/ritu": {
+   "recipe": "1deb27a7dbd3",
+   "sa": "वक्रतुण्ड",
+   "kn": "ವಕ್ರತುಂಡ",
+   "te": "వక్రతుండ"
+  },
+  "tune/correct/word-vakratunda/ritu+pitch": {
+   "recipe": "a61f6937a11e",
+   "sa": "वक्रतुण्ड",
+   "kn": "ವಕ್ರತುಂಡ",
+   "te": "వక్రతుండ"
+  },
+  "tune/correct/word-mahakaya/ritu": {
+   "recipe": "1ab3937c7d96",
+   "sa": "महाकाय",
+   "kn": "ಮಹಾಕಾಯ",
+   "te": "మహాకాయ"
+  },
+  "tune/correct/word-suryakoti/ritu": {
+   "recipe": "b629cfcc8310",
+   "kn": "ಸೂರ್ಯಕೋಟಿ",
+   "sa": "सूर्यकोटि",
+   "te": "సూర్యకోటి"
+  },
+  "tune/correct/word-samaprabha/ritu": {
+   "recipe": "67b85c1c9ea7",
+   "kn": "ಸಮಪ್ರಭ",
+   "sa": "समप्रभ",
+   "te": "సమప్రభ"
+  },
+  "tune/correct/word-nirvighnam/ritu": {
+   "recipe": "249999e8f45a",
+   "sa": "निर्विघ्नम्",
+   "kn": "ನಿರ್ವಿಘ್ನಂ",
+   "te": "నిర్విఘ్నం"
+  },
+  "tune/correct/word-nirvighnam/ritu+quiet": {
+   "recipe": "c73c5fde289a",
+   "kn": "ನಿರ್ವಿಘ್ನಂ",
+   "sa": "निर्विघ्नम्",
+   "te": "నిర్విఘ్నం"
+  },
+  "tune/correct/word-kurumedeva/ritu": {
+   "recipe": "1d17bbe54b4d",
+   "sa": "कुर्मे देव",
+   "kn": "ಕುರು ಮೇ ದೇವ",
+   "te": "కురుమే దేవా"
+  },
+  "tune/correct/word-sarvakaryeshu/ritu": {
+   "recipe": "3a8cf5ba63d9",
+   "sa": "सर्वकार्येषु",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇ ಎಶು",
+   "te": "సర్వకార్యేషు"
+  },
+  "tune/correct/word-sarvada/ritu": {
+   "recipe": "097e9879f158",
+   "sa": "सर्वदा",
+   "kn": "ಸರ್ವದಾ",
+   "te": "సర్వదా"
+  },
+  "tune/correct/line-0/nachiket": {
+   "recipe": "7eb93becfcef",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/correct/line-0/nachiket+slow": {
+   "recipe": "975d7d1adc47",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/correct/line-0/nachiket+noise": {
+   "recipe": "1210519e4a19",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/correct/line-0/nachiket+lead": {
+   "recipe": "038eec7a85a6",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "sa": "वक्रतुण्ड महाकाय",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/correct/line-1/nachiket": {
+   "recipe": "4aae56eefb7b",
+   "sa": "सूर्यकोटि समप्रभ",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ",
+   "te": "సూర్య కోటి సమప్రభ"
+  },
+  "tune/correct/line-1/nachiket+pitch": {
+   "recipe": "08fe76a9daf3",
+   "sa": "सूर्यकोटि समप्रभ",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ",
+   "te": "సూర్యకోటి సమప్రభ"
+  },
+  "tune/correct/line-1/nachiket+fast": {
+   "recipe": "2c9c6e4d7dc1",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ",
+   "sa": "सूर्यकोटि समप्रभ",
+   "te": "సూర్యకోటి సమప్రభ"
+  },
+  "tune/correct/line-1/nachiket+quiet": {
+   "recipe": "b924afbb9439",
+   "sa": "सूर्यकोटि समप्रभ",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ",
+   "te": "సూర్యకోటి సమప్రభ"
+  },
+  "tune/correct/line-2/nachiket": {
+   "recipe": "4f63ec0e38bc",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವಾ",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "tune/correct/line-2/nachiket+slow": {
+   "recipe": "9def2a2875e7",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವಾ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "tune/correct/line-2/nachiket+noise": {
+   "recipe": "cdd2ff52802c",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವಾ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "tune/correct/line-2/nachiket+lead": {
+   "recipe": "7418babecc24",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವಾ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "tune/correct/line-3/nachiket": {
+   "recipe": "39a787a2f9e8",
+   "sa": "सर्व कार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "tune/correct/line-3/nachiket+pitch": {
+   "recipe": "d45d44dd2f70",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಶು ಸರ್ವದಾ",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "te": "సర్వకార్యేష్షు సర్వదా"
+  },
+  "tune/correct/line-3/nachiket+fast": {
+   "recipe": "d875283fffc6",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "sa": "सर्व कार्येषु सर्वदा",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "tune/correct/line-3/nachiket+quiet": {
+   "recipe": "9bb91b27c46b",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "tune/correct/full/nachiket": {
+   "recipe": "6b6697c8c9c7",
+   "sa": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరు మే దేవ సర్వకార్యేశు సర్వదా"
+  },
+  "tune/correct/full/nachiket+pitch": {
+   "recipe": "24b6b27fe41c",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटिसमप्रभा निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరు మే దేవ సర్వకార్యేశు సర్వదా"
+  },
+  "tune/correct/full/nachiket+fast": {
+   "recipe": "a6b52d517a02",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटिसमप्रभा निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರುಮೆ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరుమే దేవ సర్వకార్యేశు సర్వదా"
+  },
+  "tune/correct/full/nachiket+quiet": {
+   "recipe": "dbf2e54cc92b",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕೂರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "sa": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కురుమే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "tune/correct/word-vakratunda/nachiket": {
+   "recipe": "d4abfe029746",
+   "sa": "वक्रतुण्ड",
+   "kn": "ವಕ್ರತುಂಡ",
+   "te": "వక్రతుండ"
+  },
+  "tune/correct/word-mahakaya/nachiket": {
+   "recipe": "013667261849",
+   "sa": "महाकाया",
+   "kn": "ಮಹಾಕಾಯ",
+   "te": "మహాకాయ"
+  },
+  "tune/correct/word-mahakaya/nachiket+fast": {
+   "recipe": "1c04c8fad932",
+   "kn": "ಮಹಾಕಾಯ",
+   "sa": "महाकाय",
+   "te": "మహాకాయ"
+  },
+  "tune/correct/word-suryakoti/nachiket": {
+   "recipe": "1cdae445af6c",
+   "sa": "सूर्यकोटि",
+   "kn": "ಸೂರ್ಯಕೋಟಿ",
+   "te": "సూర్య కోటి"
+  },
+  "tune/correct/word-samaprabha/nachiket": {
+   "recipe": "d82444196e54",
+   "sa": "समप्रभ",
+   "kn": "ಸಮಪ್ರಭ",
+   "te": "సమప్రభ"
+  },
+  "tune/correct/word-nirvighnam/nachiket": {
+   "recipe": "bd5b55b68dc8",
+   "kn": "ನಿರ್ವಿಘ್ನ",
+   "sa": "निर्विघ्नन्",
+   "te": "నిర్విఘ్న"
+  },
+  "tune/correct/word-kurumedeva/nachiket": {
+   "recipe": "4599f19cf529",
+   "kn": "ಕುರು ಮೇ ದೇವ",
+   "sa": "कुर्मे देव",
+   "te": "కురుమే దేవా"
+  },
+  "tune/correct/word-kurumedeva/nachiket+pitch": {
+   "recipe": "2f268fd77b05",
+   "kn": "ಕುರು ಮೇ ದೇವ",
+   "sa": "कुर्मे देव",
+   "te": "కురు మే దేవా"
+  },
+  "tune/correct/word-sarvakaryeshu/nachiket": {
+   "recipe": "45b86b38ffe8",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು",
+   "sa": "सर्व कार्येषु",
+   "te": "సర్వకార్యేషు"
+  },
+  "tune/correct/word-sarvada/nachiket": {
+   "recipe": "ac9e20814613",
+   "sa": "सर्वदा",
+   "kn": "ಸರ್ವದಾ",
+   "te": "సర్వదా"
+  },
+  "held/correct/line-0/chhavi": {
+   "recipe": "9fcca7fff6d4",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "sa": "वक्रतुण्डमहाकाय",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "held/correct/line-0/chhavi+pitch": {
+   "recipe": "ef029314cacb",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "sa": "वक्रतुण्डमहाकाय",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "held/correct/line-0/chhavi+fast": {
+   "recipe": "663b3c65bebf",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "sa": "वक्रतुण्डमहाकाय",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "held/correct/line-0/chhavi+quiet": {
+   "recipe": "8aa9f0d30f3e",
+   "sa": "वक्रतुण्डमहाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "held/correct/line-1/chhavi": {
+   "recipe": "aa444a6868f3",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ",
+   "sa": "सूर्यकोटि समप्रभा",
+   "te": "సూర్యకోటి సమప్రభా"
+  },
+  "held/correct/line-1/chhavi+slow": {
+   "recipe": "def15432e41e",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ",
+   "sa": "सूर्यकोटि समप्रभा",
+   "te": "సూర్య కోటి సమప్రభా"
+  },
+  "held/correct/line-1/chhavi+noise": {
+   "recipe": "25b8cb0f4466",
+   "sa": "सूर्यकोटि समप्रभा",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ",
+   "te": "సూర్య కోటి సమప్రభా"
+  },
+  "held/correct/line-1/chhavi+lead": {
+   "recipe": "b9e019dc457b",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ",
+   "sa": "सूर्यकोटि समप्रभा",
+   "te": "సూర్యకోటి సమప్రభా"
+  },
+  "held/correct/line-2/chhavi": {
+   "recipe": "12ed07ce7edf",
+   "sa": "निर्विघ्नं कुरु मे देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "held/correct/line-2/chhavi+pitch": {
+   "recipe": "deb66f214d0a",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ",
+   "sa": "निर्विघ्नं कुरु मे देव",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "held/correct/line-2/chhavi+fast": {
+   "recipe": "f92929a9d25b",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ",
+   "sa": "निर्विघ्नं कुरु मे देव",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "held/correct/line-2/chhavi+quiet": {
+   "recipe": "98d3a584fea2",
+   "sa": "निर्विघ्नं कुरु मे देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "held/correct/line-3/chhavi": {
+   "recipe": "421317f03123",
+   "sa": "सर्वकार्ये येशु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೆ ಯೇಶು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "held/correct/line-3/chhavi+slow": {
+   "recipe": "12fe632084db",
+   "sa": "सर्वकार्ये येशु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇ ಯೇಶು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "held/correct/line-3/chhavi+noise": {
+   "recipe": "9b22165efa0f",
+   "sa": "सर्वकार्ये येषु सर्वदा",
+   "kn": "ಸರ್ವಕಾರ್ಯೇ ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "held/correct/line-3/chhavi+lead": {
+   "recipe": "36dba61757d8",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯ ಯೇಶು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "held/correct/full/chhavi": {
+   "recipe": "ab0733adf74e",
+   "sa": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ निर्विघ्नं कुरु मे देवा सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರುಮೆ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "held/correct/full/chhavi+slow": {
+   "recipe": "ed41a022124a",
+   "sa": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा।",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರುಮೆ ದೇವ ಸರ್ವಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేష్షు సర్వదా"
+  },
+  "held/correct/full/chhavi+noise": {
+   "recipe": "505862bc4435",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटि समप्रभ निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరు మే దేవా సర్వ కార్యేషు సర్వదా"
+  },
+  "held/correct/full/chhavi+lead": {
+   "recipe": "abbaa58c1b61",
+   "sa": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ निर्विघ्नं कुरु मे देवा सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರುಮೆ ದೇವಾ ಸರ್ವಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేష్షు సర్వదా"
+  },
+  "held/correct/word-vakratunda/chhavi": {
+   "recipe": "98dec1f0bae2",
+   "sa": "वक्रतुण्ड",
+   "kn": "ವಕ್ರತುಂಡ",
+   "te": "వక్రతుండ"
+  },
+  "held/correct/word-vakratunda/chhavi+pitch": {
+   "recipe": "f466ceaf8717",
+   "sa": "वक्रतुण्ड",
+   "kn": "ವಕ್ರತುಂಡ",
+   "te": "వక్రతుండ"
+  },
+  "held/correct/word-mahakaya/chhavi": {
+   "recipe": "0c6e6fc4813e",
+   "sa": "महाकाय",
+   "kn": "ಮಹಾಕಾಯ",
+   "te": "మహాకాయ"
+  },
+  "held/correct/word-suryakoti/chhavi": {
+   "recipe": "767981e815fa",
+   "sa": "सूर्यकोटि",
+   "kn": "ಸೂರ್ಯಕೋಟಿ",
+   "te": "సూర్యకోటి"
+  },
+  "held/correct/word-samaprabha/chhavi": {
+   "recipe": "2dd6baa89e68",
+   "sa": "समप्रभा",
+   "kn": "ಸಮಪ್ರಭ",
+   "te": "సమప్రభ"
+  },
+  "held/correct/word-nirvighnam/chhavi": {
+   "recipe": "44ffcef85ac5",
+   "sa": "निर्विघ्नम्",
+   "kn": "ನಿರ್ವಿಘ್ನಂ",
+   "te": "నిర్విఘ్నం"
+  },
+  "held/correct/word-nirvighnam/chhavi+quiet": {
+   "recipe": "07de5f400eb3",
+   "sa": "निर्विघ्नम्",
+   "kn": "ನಿರ್ವಿಘ್ನಂ",
+   "te": "నిర్విఘ్నం"
+  },
+  "held/correct/word-kurumedeva/chhavi": {
+   "recipe": "c23dbfc1a4fd",
+   "sa": "कुरु मी देव",
+   "kn": "ಕುರು, ನೀ ದೇವ.",
+   "te": "కూర్ము దేవా"
+  },
+  "held/correct/word-sarvakaryeshu/chhavi": {
+   "recipe": "66efeb948e9f",
+   "sa": "सर्वकार्येषु",
+   "kn": "ಸರ್ವಕಾರ್ಯೇಷು",
+   "te": "సర్వకార్యేశు"
+  },
+  "held/correct/word-sarvada/chhavi": {
+   "recipe": "e7bc1cbf171e",
+   "sa": "सर्वदा",
+   "kn": "ಸರ್ವದಾ",
+   "te": "సర్వదా"
+  },
+  "held/correct/line-0/ratan": {
+   "recipe": "16995390cd4b",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "held/correct/line-0/ratan+slow": {
+   "recipe": "bc27556371ce",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "held/correct/line-0/ratan+noise": {
+   "recipe": "93f8b5b55e30",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "held/correct/line-0/ratan+lead": {
+   "recipe": "d3659cbac8a1",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "held/correct/line-1/ratan": {
+   "recipe": "2840553e68d3",
+   "sa": "सूर्यकोटि समप्रभा",
+   "kn": "ಸೂರ್ಯ ಕೋಟಿ ಸಮಪ್ರಭಾ",
+   "te": "సూర్య కోటి సమప్రభా"
+  },
+  "held/correct/line-1/ratan+pitch": {
+   "recipe": "a3fa0eda16e1",
+   "sa": "सूर्यकोटि समप्रभा",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ",
+   "te": "సూర్యకోటి సమప్రభ"
+  },
+  "held/correct/line-1/ratan+fast": {
+   "recipe": "0dccbbd91fe9",
+   "sa": "सूर्यकोटि समप्रभा",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ",
+   "te": "సూర్య కోటి సమప్రభా"
+  },
+  "held/correct/line-1/ratan+quiet": {
+   "recipe": "ca38330de56d",
+   "sa": "सूर्यकोटी समप्रभा",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ",
+   "te": "సూర్యకోటి సమప్రభ"
+  },
+  "held/correct/line-2/ratan": {
+   "recipe": "ea0c7d04b00d",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರುಮೆ ದೇವಾ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "held/correct/line-2/ratan+slow": {
+   "recipe": "f45ce367c4d0",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರುಮೇ ದೇವಾ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "held/correct/line-2/ratan+noise": {
+   "recipe": "fecd7b20e5e0",
+   "sa": "निर्विघ्नं कुरु मे देवा।",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರುಮೇ ದೇವ",
+   "te": "నిర్విఘ్నం కూరుమే దేవా."
+  },
+  "held/correct/line-2/ratan+lead": {
+   "recipe": "eda6f53377b6",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರುಮೆ ದೇವಾ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "held/correct/line-3/ratan": {
+   "recipe": "5838d449ea34",
+   "sa": "सर्व कार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "held/correct/line-3/ratan+pitch": {
+   "recipe": "fc57d73f9f14",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేష్షు సర్వదా"
+  },
+  "held/correct/line-3/ratan+fast": {
+   "recipe": "abceac29ed61",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేష్షు సర్వదా"
+  },
+  "held/correct/line-3/ratan+quiet": {
+   "recipe": "f45cbfd9d9e3",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಶು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "held/correct/full/ratan": {
+   "recipe": "8e81803e2f5a",
+   "sa": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभा निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభా నిర్విఘ్నం కురు మే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "held/correct/full/ratan+pitch": {
+   "recipe": "a881d6871756",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटिसमप्रभा निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభా నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "held/correct/full/ratan+fast": {
+   "recipe": "40aeb8895891",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटिसमप्रभा निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభా నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేషు సర్వదా"
+  },
+  "held/correct/full/ratan+quiet": {
+   "recipe": "4fa7b4483865",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटिसमप्रभा निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ ನಿರ್ವಿಘ್ನಂ ಕುರುಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభా నిర్విఘ్నం కురు మే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "held/correct/word-vakratunda/ratan": {
+   "recipe": "70a66be38619",
+   "sa": "वक्रतुण्ड",
+   "kn": "ವಕ್ರತುಂಡ",
+   "te": "వక్రతుండ"
+  },
+  "held/correct/word-mahakaya/ratan": {
+   "recipe": "e7c3ea5137d3",
+   "sa": "महाकाय",
+   "kn": "ಮಹಾಕಾಯ",
+   "te": "మహాకాయ"
+  },
+  "held/correct/word-mahakaya/ratan+fast": {
+   "recipe": "71f0c27e2278",
+   "sa": "महाकाय",
+   "kn": "ಮಹಾಕಾಯ",
+   "te": "మహాకయ"
+  },
+  "held/correct/word-suryakoti/ratan": {
+   "recipe": "82956588c2fa",
+   "sa": "सूर्यकोटि",
+   "kn": "ಸೂರ್ಯಕೋಟಿ",
+   "te": "సూర్యకోటి"
+  },
+  "held/correct/word-samaprabha/ratan": {
+   "recipe": "47a1f447bddb",
+   "sa": "समप्रभा",
+   "kn": "ಸಮಪ್ರಭ",
+   "te": "సమప్రభ"
+  },
+  "held/correct/word-nirvighnam/ratan": {
+   "recipe": "cf969c7bbb82",
+   "sa": "निर्विघ्नम्",
+   "kn": "ನಿರ್ವಿಘ್ನಂ",
+   "te": "నిర్విఘ్నం"
+  },
+  "held/correct/word-kurumedeva/ratan": {
+   "recipe": "bf0ab57e9e02",
+   "sa": "कुरु मे देवा",
+   "kn": "ಕುರುಮೇ ದೇವ",
+   "te": "కురుమే దేవా"
+  },
+  "held/correct/word-kurumedeva/ratan+pitch": {
+   "recipe": "4e7b1f057c9d",
+   "sa": "कुरु मे देव",
+   "kn": "ಕೂರುದೇವ",
+   "te": "కూర్మే దేవా"
+  },
+  "held/correct/word-sarvakaryeshu/ratan": {
+   "recipe": "8f51eb2167bc",
+   "sa": "सर्वकार्येषु",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು",
+   "te": "సర్వకార్యేషు"
+  },
+  "held/correct/word-sarvada/ratan": {
+   "recipe": "7e6addd4549d",
+   "sa": "सर्वदा",
+   "kn": "ಸರ್ವದಾ",
+   "te": "సర్వదా"
+  },
+  "held/correct/line-0/kunal": {
+   "recipe": "cb14b0e67d5c",
+   "sa": "वक्रतुण्डमहाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "held/correct/line-1/kunal": {
+   "recipe": "bc07183d982a",
+   "sa": "सूर्यकोटि समप्रभा",
+   "kn": "ಸೂರ್ಯ ಕೋಟಿ ಸಮಪ್ರಭಾ",
+   "te": "సూర్య కోటి సమప్రభా"
+  },
+  "held/correct/line-2/kunal": {
+   "recipe": "719c3daff84f",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರುಮೆ ದೇವಾ",
+   "te": "నిర్విఘ్నం కూరుమే దేవా"
+  },
+  "held/correct/line-3/kunal": {
+   "recipe": "4a120c804196",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేష్షు సర్వదా"
+  },
+  "held/correct/full/kunal": {
+   "recipe": "2459874c74c3",
+   "sa": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा।",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ నిర్విఘ్నం కూరు మే దేవ సర్వకార్యేశు సర్వదా"
+  },
+  "held/correct/word-vakratunda/kunal": {
+   "recipe": "74591c41a7e0",
+   "sa": "वक्रतुण्ड",
+   "kn": "ವಕ್ರತುಂಡ",
+   "te": "వక్రతుండ"
+  },
+  "held/correct/word-suryakoti/kunal": {
+   "recipe": "968e932ffdf6",
+   "sa": "सूर्यकोटि",
+   "kn": "ಸೂರ್ಯ ಕೋಟಿ",
+   "te": "సూర్య కోటి"
+  },
+  "held/correct/word-nirvighnam/kunal": {
+   "recipe": "3791cd6be143",
+   "sa": "निर्विघ्नम्",
+   "kn": "ನಿರ್ವಿಘ್ನಂ",
+   "te": "నిర్విఘ్నం"
+  },
+  "held/correct/word-sarvakaryeshu/kunal": {
+   "recipe": "32f6850de242",
+   "sa": "सर्वकार्येषु",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು",
+   "te": "సర్వకార్యేష్షు"
+  },
+  "held/correct/line-0/ishita": {
+   "recipe": "8db62bfdbcc1",
+   "sa": "वक्रतुंडा महाकाया",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండా మహకాయ"
+  },
+  "held/correct/line-1/ishita": {
+   "recipe": "decd280b2d6d",
+   "sa": "सूर्य कोटि समप्रभा",
+   "kn": "ಸೂರ್ಯ ಕೋಟಿ ಸಮಪ್ರಭ",
+   "te": "సూర్య కోటి సమప్రభ"
+  },
+  "held/correct/line-2/ishita": {
+   "recipe": "88199ae7d0cb",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವಾ",
+   "te": "నిర్విఘ్నం కూరు మే దేవా"
+  },
+  "held/correct/line-3/ishita": {
+   "recipe": "fa41859d97b9",
+   "sa": "सर्व कार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేషు సర్వదా"
+  },
+  "held/correct/full/ishita": {
+   "recipe": "fbdeb6feb23e",
+   "sa": "वक्रतुण्ड महाकाया सूर्यकोटि समप्रभा निर्विघ्नं कुरु मे देवा सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయా సూర్యకోటి సమప్రభా నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "held/correct/word-mahakaya/ishita": {
+   "recipe": "0ac3cd1fa125",
+   "sa": "महाकाय",
+   "kn": "ಮಹಾಕಾಯ",
+   "te": "మహాకాయ"
+  },
+  "held/correct/word-samaprabha/ishita": {
+   "recipe": "39b33ab7618c",
+   "sa": "समप्रभ",
+   "kn": "ಸಮಪ್ರಭ",
+   "te": "సమప్రభ"
+  },
+  "held/correct/word-kurumedeva/ishita": {
+   "recipe": "160949e6ede8",
+   "sa": "कुरु मे देव",
+   "kn": "ಕುರು ಮೇ ದೇವ",
+   "te": "కురు మే దేవా"
+  },
+  "held/correct/word-sarvada/ishita": {
+   "recipe": "cb10caec1c5a",
+   "sa": "सर्वदा",
+   "kn": "ಸರ್ವದಾ",
+   "te": "సర్వదా"
+  },
+  "tune/wrong/chandrakoti/ritu": {
+   "recipe": "c5fe1f289f8b",
+   "sa": "चंद्रकोटी समप्रभा",
+   "kn": "ಚಂದ್ರಕೋಟಿ ಸಮಪ್ರಭಾ",
+   "te": "చంద్రకోటి సమప్రభ"
+  },
+  "tune/wrong/chandrakoti/nachiket": {
+   "recipe": "497ce95b9589",
+   "sa": "चंद्रकोटी समप्रभ",
+   "kn": "ಚಂದ್ರಕೋಟಿ ಸಮಪ್ರಭ",
+   "te": "చంద్రకోటి సమప్రభ"
+  },
+  "tune/wrong/mahadeva/ritu": {
+   "recipe": "75b3a72dc773",
+   "sa": "वक्रतुण्डमहादेव",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾದೇವ",
+   "te": "వక్రతుండ మహాదేవ"
+  },
+  "tune/wrong/mahadeva/nachiket": {
+   "recipe": "36a676409eea",
+   "sa": "वक्रतुण्डमहादेव",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾದೇವ",
+   "te": "వక్రతుండ మహాదేవ"
+  },
+  "tune/wrong/mahadeva/nachiket+slow": {
+   "recipe": "da8d0f541ce2",
+   "sa": "वक्रतुण्डमहादेव",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾದೇವ",
+   "te": "వక్రతుండ మహాదేవ"
+  },
+  "tune/wrong/namaste/ritu": {
+   "recipe": "896040cfae03",
+   "sa": "सर्वकार्येषु नमस्ते",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ನಮಸ್ತೆ",
+   "te": "సర్వకార్యేశు నమస్తే"
+  },
+  "tune/wrong/namaste/nachiket": {
+   "recipe": "34d0a7a67730",
+   "sa": "सर्वकार्येषु नमस्ते",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ನಮಸ್ತೆ.",
+   "te": "సర్వకార్యేష్షు నమస్తే"
+  },
+  "tune/skipped/mahakaya/ritu": {
+   "recipe": "1deb27a7dbd3",
+   "sa": "वक्रतुण्ड",
+   "kn": "ವಕ್ರತುಂಡ",
+   "te": "వక్రతుండ"
+  },
+  "tune/skipped/mahakaya/nachiket": {
+   "recipe": "d4abfe029746",
+   "sa": "वक्रतुण्ड",
+   "kn": "ವಕ್ರತುಂಡ",
+   "te": "వక్రతుండ"
+  },
+  "tune/skipped/mahakaya/nachiket+fast": {
+   "recipe": "f9c949558234",
+   "sa": "वक्रतुंडा",
+   "kn": "ವಕ್ರತುಂಡ",
+   "te": "వక్రతుండా"
+  },
+  "tune/skipped/me/ritu": {
+   "recipe": "c3ed38291341",
+   "sa": "निर्विघ्नं कुरु देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ದೇವ",
+   "te": "నిర్విఘ్నం కూరు దేవా"
+  },
+  "tune/skipped/me/nachiket": {
+   "recipe": "46610dd669aa",
+   "sa": "निर्विघ्नं कुरु देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ದೇವ",
+   "te": "నిర్విఘ్నం కూరు దేవా"
+  },
+  "tune/skipped/suryakoti/ritu": {
+   "recipe": "67b85c1c9ea7",
+   "sa": "समप्रभ",
+   "kn": "ಸಮಪ್ರಭ",
+   "te": "సమప్రభ"
+  },
+  "tune/skipped/suryakoti/nachiket": {
+   "recipe": "d82444196e54",
+   "sa": "समप्रभ",
+   "kn": "ಸಮಪ್ರಭ",
+   "te": "సమప్రభ"
+  },
+  "tune/skipped/suryakoti/nachiket+noise": {
+   "recipe": "d64d83bf586a",
+   "sa": "समप्रभ",
+   "kn": "ಸಮಪ್ರಭ",
+   "te": "సమప్రభ."
+  },
+  "tune/skipped/full-mahakaya/ritu": {
+   "recipe": "fae15523fd8f",
+   "sa": "वक्रतुण्डा सूर्यकोटि समप्रभा निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండా సూర్యకోటి సమప్రభా నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేశు సర్వదా"
+  },
+  "tune/skipped/full-mahakaya/nachiket": {
+   "recipe": "db9e76bb64d7",
+   "sa": "वक्रतुण्ड सूर्यकोटि समप्रभा निर्विघ्नं कुरु मे देवा सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండా సూర్యకోటి సమప్రభా నిర్విఘ్నం కూరు మే దేవా సర్వకార్యేషు సర్వదా"
+  },
+  "tune/swapped/line-0/ritu": {
+   "recipe": "390e5ac3eeb4",
+   "sa": "महाकाय वक्रतुण्ड",
+   "kn": "ಮಹಾಕಾಯ ವಕ್ರತುಂಡ",
+   "te": "మహాకాయ వక్రతుండ"
+  },
+  "tune/swapped/line-0/nachiket": {
+   "recipe": "6f33777233bf",
+   "sa": "महाकाय वक्रतुण्ड",
+   "kn": "ಮಹಾಕಾಯ ವಕ್ರತುಂಡ",
+   "te": "మహాకాయ వక్రతుండ"
+  },
+  "tune/swapped/line-0/nachiket+quiet": {
+   "recipe": "5853dd3e37fd",
+   "sa": "महाकाय वक्रतुण्ड",
+   "kn": "ಮಹಾಕಾಯ ವಕ್ರತುಂಡ",
+   "te": "మహాకాయ వక్రతుండ"
+  },
+  "tune/swapped/full-line-2/ritu": {
+   "recipe": "6900c63ed202",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटि समप्रभा कुरु मे देवा निर्विघ्नं सर्वकार्येषु सर्वदा",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ಕುರು ಮೇ ದೇವಾ ನಿರ್ವಿಘ್ನಂ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభా కూరు మే దేవా నిర్విఘ్నం సర్వకార్యేశు సర్వదా"
+  },
+  "tune/swapped/full-line-2/nachiket": {
+   "recipe": "3c889e292854",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटिसमप्रभ। कुरु मे देव निर्विघ्नं सर्वकार्येषु सर्वदा।",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ಕುರು ಮೇ ದೇವ ನಿರ್ವಿಘ್ನಂ ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ కూరు మే దేవ నిర్విఘ్నం సర్వకార్యేషు సర్వదా"
+  },
+  "tune/long-to-short/mahakaya/ritu": {
+   "recipe": "3b0fc4872a0e",
+   "sa": "वक्रतुण्डमहाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/long-to-short/mahakaya/nachiket": {
+   "recipe": "3e4bd7e14e45",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/long-to-short/mahakaya/nachiket+lead": {
+   "recipe": "2c8a23217049",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+   "te": "వక్రతుండ మహాకాయ"
+  },
+  "tune/long-to-short/sarvada/ritu": {
+   "recipe": "fea7bfdfa3e6",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ",
+   "te": "సర్వకార్యేష్షు సర్వదా"
+  },
+  "tune/long-to-short/sarvada/nachiket": {
+   "recipe": "92a2d821e71d",
+   "sa": "सर्वकार्येषु सर्वदक्",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಕ್ಕ",
+   "te": "సర్వకార్యేష్షు సర్వదక్"
+  },
+  "tune/long-to-short/word-mahakaya/ritu": {
+   "recipe": "49a4b918dac8",
+   "sa": "महाकय",
+   "kn": "ಮಹಾಕಯ್ಯ",
+   "te": "మహాకయ్య"
+  },
+  "tune/long-to-short/word-mahakaya/nachiket": {
+   "recipe": "8473f26ad7cc",
+   "sa": "महाकया",
+   "kn": "ಮಹಾಕಯಾ",
+   "te": "మహాకయా"
+  },
+  "tune/long-to-short/word-mahakaya/nachiket+pitch": {
+   "recipe": "95b23abc9dbd",
+   "sa": "महाकया",
+   "kn": "ಮಹಾಕಾಯ",
+   "te": "మహాకయా"
+  },
+  "tune/short-to-long/samaprabha/ritu": {
+   "recipe": "e84e4dacc1eb",
+   "sa": "सूर्यकोटि समाप्रभ",
+   "kn": "ಸೂರ್ಯ ಕೋಟಿ ಸಮ ಪ್ರಭ",
+   "te": "సూర్య కోటి సమప్రభ"
+  },
+  "tune/short-to-long/samaprabha/nachiket": {
+   "recipe": "a0f21daa3c81",
+   "sa": "सूर्यकोटि समाप्रभा",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ"
+  },
+  "tune/s-sh/karyesu/ritu": {
+   "recipe": "e1f947933b1f",
+   "sa": "सर्वकार्येसु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಸು ಸರ್ವದಾ"
+  },
+  "tune/s-sh/karyesu/nachiket": {
+   "recipe": "37f678c3ad33",
+   "sa": "सर्वकार्येसु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಸು ಸರ್ವದಾ"
+  },
+  "tune/s-sh/shamaprabha/ritu": {
+   "recipe": "0a0dec6e0b74",
+   "sa": "सूर्यकोटि समप्रभ",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಶಮಪ್ರಭ"
+  },
+  "tune/s-sh/shamaprabha/nachiket": {
+   "recipe": "4091daa07d55",
+   "sa": "सूर्यकोटि शमप्रभा",
+   "kn": "ಸೂರ್ಯ ಕೋಟಿ ಶಮಪ್ರಭಾ"
+  },
+  "tune/r-dropped/vakatunda/ritu": {
+   "recipe": "64675c390181",
+   "sa": "वकुतुण्ड महाकाय",
+   "kn": "ವಕತುಂಡ ಮಹಾಕಾಯ"
+  },
+  "tune/r-dropped/vakatunda/nachiket": {
+   "recipe": "a0dd77241d7b",
+   "sa": "वकतुण्ड महाकाय",
+   "kn": "ವಕತುಂಡ ಮಹಾಕಾಯ"
+  },
+  "tune/r-dropped/samapabha/ritu": {
+   "recipe": "c5771485ae2c",
+   "sa": "समपभ",
+   "kn": "ಸಮಪಭ"
+  },
+  "tune/r-dropped/samapabha/nachiket": {
+   "recipe": "916e441f212a",
+   "sa": "समपभा",
+   "kn": "ಸಮಪ ಭ"
+  },
+  "tune/u-o/kuro/ritu": {
+   "recipe": "223d27f06869",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಗ್ಧಂ ಕರೋ ಮೇ ದೇವಾ"
+  },
+  "tune/u-o/kuro/nachiket": {
+   "recipe": "d03865a01a98",
+   "sa": "निर्विघ्नं कुरु मे देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರೋ ಮೇ ದೇವಾ"
+  },
+  "tune/u-o/vakratonda/ritu": {
+   "recipe": "45499fbda2f4",
+   "sa": "वक्रतोंडा",
+   "kn": "ವಕ್ರತೊಂಡ"
+  },
+  "tune/u-o/vakratonda/nachiket": {
+   "recipe": "99362b3aee56",
+   "sa": "वक्रतोंड",
+   "kn": "ವಕ್ರತೊಂಡ"
+  },
+  "tune/halfway/full-half/ritu": {
+   "recipe": "67cde7510a8a",
+   "sa": "वक्रतुण्डमहाकाय सूर्यकोटि समप्रभ",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ"
+  },
+  "tune/halfway/full-half/nachiket": {
+   "recipe": "46b7b13cc56c",
+   "sa": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ"
+  },
+  "tune/halfway/kuru/ritu": {
+   "recipe": "0b4c161a1fe5",
+   "sa": "निर्विघ्नं कुरु",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕರು"
+  },
+  "tune/halfway/kuru/nachiket": {
+   "recipe": "8aef80d3a4ad",
+   "sa": "निर्विघ्नं कुरु",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು"
+  },
+  "tune/repeat/vakratunda/ritu": {
+   "recipe": "205f09efcddd",
+   "sa": "वक्रतुण्ड वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ವಕ್ರತುಂಡ ಮಹಾಕಾಯ"
+  },
+  "tune/repeat/vakratunda/nachiket": {
+   "recipe": "a881151f2ffd",
+   "sa": "वक्रतुण्ड वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ, ವಕ್ರತುಂಡ ಮಹಾಕಾಯ."
+  },
+  "tune/repeat/kuru/ritu": {
+   "recipe": "a8d4eb156e51",
+   "sa": "निर्विघ्नं कुरु कुरु मे देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಕುರು ಮೇ ದೇವ"
+  },
+  "tune/repeat/kuru/nachiket": {
+   "recipe": "082e86e9fd4a",
+   "sa": "निर्विघ्नं कुरु कुरु मे देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಕುರುಮೆ ದೇವ"
+  },
+  "tune/repeat/line-1/ritu": {
+   "recipe": "73ba2e503eb2",
+   "sa": "सूर्यकोटि समप्रभ सूर्यकोटि समप्रभ",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ"
+  },
+  "tune/repeat/line-1/nachiket": {
+   "recipe": "f557bb3f7dd7",
+   "sa": "सूर्यकोटि समप्रभा सूर्यकोटि समप्रभा",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ"
+  },
+  "tune/repeat/word-sarvada/ritu": {
+   "recipe": "44d345669e3a",
+   "sa": "सर्वदा सर्वदा",
+   "kn": "ಸರ್ವದಾ ಸರ್ವದಾ"
+  },
+  "tune/repeat/word-sarvada/nachiket": {
+   "recipe": "44cc35cfbcad",
+   "sa": "सर्वदा सर्वदा",
+   "kn": "ಸರ್ವದಾ ಸರ್ವದಾ"
+  },
+  "tune/self-correct/mahakaya/ritu": {
+   "recipe": "4a2b170a441b",
+   "sa": "वक्रतुण्ड महाकाय महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಮಹಾಕಾಯ"
+  },
+  "tune/self-correct/mahakaya/nachiket": {
+   "recipe": "9941f629f087",
+   "sa": "वक्रतुण्ड महाकाय महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಮಹಾಕಾಯ"
+  },
+  "tune/self-correct/suryakoti/ritu": {
+   "recipe": "850f41b78b72",
+   "sa": "चंद्रकोटी सूर्यकोटी समप्रभ",
+   "kn": "ಚಂದ್ರಕೋಟಿ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ"
+  },
+  "tune/self-correct/suryakoti/nachiket": {
+   "recipe": "7f42737cbecc",
+   "sa": "चंद्रकोटी सूर्यकोटी समप्रभा",
+   "kn": "ಚಂದ್ರಕೋಟಿ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ"
+  },
+  "tune/known-limit/vigna/ritu": {
+   "recipe": "e44db7b5d5c9",
+   "sa": "निर्विघ्नं कुरु मे देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ"
+  },
+  "tune/known-limit/prabba/ritu": {
+   "recipe": "baa64c0f0ae1",
+   "sa": "सूर्यकोटी समप्रभा",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭಾ"
+  },
+  "held/wrong/ekadanta/chhavi": {
+   "recipe": "6bd98dbb048c",
+   "sa": "एकदन्त महाकाय",
+   "kn": "ಏಕದಂತ ಮಹಾಕಾಯ"
+  },
+  "held/wrong/ekadanta/ratan": {
+   "recipe": "0967d24a21e3",
+   "sa": "एकदन्त महाकाय",
+   "kn": "ಏಕದಂತ ಮಹಾಕಾಯ"
+  },
+  "held/wrong/namaskaram/chhavi": {
+   "recipe": "d2eff791a0a4",
+   "sa": "नमस्कारम्, कुर्मि देवा।",
+   "kn": "ನಮಸ್ಕಾರಂ ಕುರುಮಿ ದೇವಾ"
+  },
+  "held/wrong/namaskaram/ratan": {
+   "recipe": "0b7ba3ea5136",
+   "sa": "नमस्कारं कुर्मे देवा",
+   "kn": "ನಮಸ್ಕಾರಂ ಕುರುಮೇ ದೇವಾ"
+  },
+  "held/wrong/namonamah/chhavi": {
+   "recipe": "9082c2c4847b",
+   "sa": "सूर्यकोटि नमो नमः",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ನಮೋ ನಮಃ"
+  },
+  "held/wrong/namonamah/ratan": {
+   "recipe": "571d67b784e6",
+   "sa": "सूर्यकोटि नमो नमः",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ನಮೋ ನಮಃ"
+  },
+  "held/skipped/sarvada/chhavi": {
+   "recipe": "66efeb948e9f",
+   "sa": "सर्वकार्येषु",
+   "kn": "ಸರ್ವಕಾರ್ಯೇಷು",
+   "te": "సర్వకార్యేశు"
+  },
+  "held/skipped/sarvada/ratan": {
+   "recipe": "8f51eb2167bc",
+   "sa": "सर्वकार्येषु",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು",
+   "te": "సర్వకార్యేషు"
+  },
+  "held/skipped/nirvighnam/chhavi": {
+   "recipe": "c23dbfc1a4fd",
+   "sa": "कुरु मी देव",
+   "kn": "ಕುರು, ನೀ ದೇವ.",
+   "te": "కూర్ము దేవా"
+  },
+  "held/skipped/nirvighnam/ratan": {
+   "recipe": "bf0ab57e9e02",
+   "sa": "कुरु मे देवा",
+   "kn": "ಕುರುಮೇ ದೇವ",
+   "te": "కురుమే దేవా"
+  },
+  "held/skipped/deva/chhavi": {
+   "recipe": "607832836523",
+   "sa": "निर्विघ्नं कुरु मी",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರುಮಿ"
+  },
+  "held/skipped/deva/ratan": {
+   "recipe": "7f851adbb9f4",
+   "sa": "निर्विघ्नं कुरु मे",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ"
+  },
+  "held/swapped/line-3/chhavi": {
+   "recipe": "eaecd3acac01",
+   "sa": "सर्वदा सर्वकार्येषु",
+   "kn": "ಸರ್ವದಾ ಸರ್ವ ಕಾರ್ಯೇಷು"
+  },
+  "held/swapped/line-3/ratan": {
+   "recipe": "8fcfb1cba26d",
+   "sa": "सर्वदा सर्वकार्येषु",
+   "kn": "ಸರ್ವದಾ ಸರ್ವ ಕಾರ್ಯೇಷು"
+  },
+  "held/swapped/line-1/chhavi": {
+   "recipe": "c3e73f5d19b7",
+   "sa": "समप्रभ सूर्यकोटि",
+   "kn": "ಸಮಪ್ರಭ ಸೂರ್ಯಕೋಟಿ"
+  },
+  "held/swapped/line-1/ratan": {
+   "recipe": "36576f518783",
+   "sa": "समप्रभा सूर्यकोटि",
+   "kn": "ಸಮಪ್ರಭ, ಸೂರ್ಯಕೋಟಿ"
+  },
+  "held/long-to-short/karyeshu/chhavi": {
+   "recipe": "9b8230480df5",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಶು ಸರ್ವದಾ"
+  },
+  "held/long-to-short/karyeshu/ratan": {
+   "recipe": "cdc319c1ac38",
+   "sa": "सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸರ್ವದಾ"
+  },
+  "held/long-to-short/mahakaya/chhavi": {
+   "recipe": "e6b52aa50ab8",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಯ್ಯ"
+  },
+  "held/long-to-short/mahakaya/ratan": {
+   "recipe": "87745af09bda",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಯ"
+  },
+  "held/long-to-short/word-sarvada/chhavi": {
+   "recipe": "9cd01cd8f887",
+   "sa": "सर्वदा",
+   "kn": "ಸರ್ವದಾ"
+  },
+  "held/long-to-short/word-sarvada/ratan": {
+   "recipe": "fb32f796da3d",
+   "sa": "सर्वदा",
+   "kn": "ಸರ್ವದ"
+  },
+  "held/short-to-long/vakratunda/chhavi": {
+   "recipe": "a922a486287e",
+   "sa": "वक्रतुण्डमहाकाय",
+   "kn": "ವಕ್ರಾತುಂಡ ಮಹಾಕಾಯ"
+  },
+  "held/short-to-long/vakratunda/ratan": {
+   "recipe": "f38160920478",
+   "sa": "वक्रतुण्ड महाकाय",
+   "kn": "ವಕ್ರಾತುಂಡ ಮಹಾಕಾಯ"
+  },
+  "held/s-sh/shurya/chhavi": {
+   "recipe": "2b1be9e99193",
+   "sa": "सूर्यकोटिसमप्रभा",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮ ಪ್ರಭಾ"
+  },
+  "held/s-sh/shurya/ratan": {
+   "recipe": "1aba6a939721",
+   "sa": "सूर्यकोटि समप्रभा",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ"
+  },
+  "held/s-sh/word-karyesu/chhavi": {
+   "recipe": "c710a83bd1da",
+   "sa": "सर्वकार्येषु",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಸು"
+  },
+  "held/s-sh/word-karyesu/ratan": {
+   "recipe": "28a56975adba",
+   "sa": "सर्वकार्येसु",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಸು"
+  },
+  "held/r-dropped/nivighnam/chhavi": {
+   "recipe": "ce2cc5a67b33",
+   "sa": "निविघ्नं कुरु मे देवा",
+   "kn": "ನಿವಿಘ್ನಂ ಕುರು ಮೇ ದೇವಾ"
+  },
+  "held/r-dropped/nivighnam/ratan": {
+   "recipe": "90eccc1e2853",
+   "sa": "निविघ्नम कुरु मे देवा",
+   "kn": "ನಿವಿಗ್ಘಂ ಕುರುಮೇ ದೇವಾ"
+  },
+  "held/r-dropped/savada/chhavi": {
+   "recipe": "b8ae35a3b182",
+   "sa": "सर्वकार्येषु सवदा",
+   "kn": "ಸರ್ವಕಾರ್ಯೇಷು ಸವದ"
+  },
+  "held/r-dropped/savada/ratan": {
+   "recipe": "61548c0b6394",
+   "sa": "सर्वकार्येषु सवदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಷು ಸವದ"
+  },
+  "held/u-o/koru/chhavi": {
+   "recipe": "2c09f2c5f91c",
+   "sa": "निर्विघ्नं कुरु मे देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕರು ಮೇ ದೇವ"
+  },
+  "held/u-o/koru/ratan": {
+   "recipe": "ada1fd7cf742",
+   "sa": "निर्विघ्नं कुरु मे देव",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ"
+  },
+  "held/u-o/soryakoti/chhavi": {
+   "recipe": "e224a487f23e",
+   "sa": "सूर्यकोटी",
+   "kn": "ಸೂರ್ಯಕೋಟಿ"
+  },
+  "held/u-o/soryakoti/ratan": {
+   "recipe": "649082bf5f37",
+   "sa": "सूर्यकोटि",
+   "kn": "ಸೂರ್ಯಕೋಟಿ"
+  },
+  "held/halfway/full-quarter/ratan": {
+   "recipe": "268473f356ec",
+   "sa": "वक्रतुण्ड महाकाय सूर्यकोटी",
+   "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ"
+  },
+  "held/halfway/sarva/chhavi": {
+   "recipe": "327c596efede",
+   "sa": "सर्वका",
+   "kn": "ಸರ್ವ್ ಕಾ"
+  },
+  "held/halfway/sarva/ratan": {
+   "recipe": "7fe22f381ad0",
+   "sa": "सर्वका",
+   "kn": "ಸರ್ವಕಾ"
+  },
+  "held/repeat/samaprabha/chhavi": {
+   "recipe": "5e2b23ce5bc1",
+   "sa": "सूर्यकोटि समप्रभा समप्रभा",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ ಸಮಪ್ರಭ"
+  },
+  "held/repeat/sarva/chhavi": {
+   "recipe": "7ffd07f56155",
+   "sa": "सर्व सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಸರ್ವ ಕಾರ್ಯೇಶು ಸರ್ವದಾ"
+  },
+  "held/repeat/word-mahakaya/chhavi": {
+   "recipe": "8640348d214d",
+   "sa": "महाकाय महाकाय",
+   "kn": "ಮಹಾಕಾಯ ಮಹಾಕಾಯ"
+  },
+  "held/self-correct/kuru/chhavi": {
+   "recipe": "d7326cf89fa8",
+   "sa": "निर्विघ्नं कुरु कुरोमि देवा",
+   "kn": "ನಿರ್ವಿಘ್ನಂ ಕುರೋ ಕುರುಮಿ ದೇವಾ"
+  },
+  "held/self-correct/karyeshu/chhavi": {
+   "recipe": "71681dd4070d",
+   "sa": "सर्वकार्येषु सर्वकार्येषु सर्वदा",
+   "kn": "ಸರ್ವ ಕಾರ್ಯೇಸು ಸರ್ವ ಕಾರ್ಯೇಶು ಸರ್ವದಾ"
+  },
+  "held/self-correct/half-word/chhavi": {
+   "recipe": "dde06db1ee98",
+   "sa": "सूर्यकोटि सम समप्रभ",
+   "kn": "ಸೂರ್ಯಕೋಟಿ ಸಮ ಸಮಪ್ರಭ"
+  },
+  "tune/unrelated/hindi-line-0/ritu": {
+   "recipe": "47eef18bec94",
+   "sa": "मुझे भूक लगी है आज खाने में क्या बना है",
+   "kn": "ಮುಜೇ ಭೂಖ್ ಲಗಿ ಹೆ. ಆಜ್ ಖಾನೆ ಮೇ ಕ್ಯಾ ಬನಾ ಹೆ?"
+  },
+  "tune/unrelated/hindi-line-2/ritu": {
+   "recipe": "47eef18bec94",
+   "sa": "मुझे भूक लगी है आज खाने में क्या बना है",
+   "kn": "ಮುಜೇ ಭೂಖ್ ಲಗಿ ಹೆ. ಆಜ್ ಖಾನೆ ಮೇ ಕ್ಯಾ ಬನಾ ಹೆ?"
+  },
+  "tune/unrelated/hindi-full/ritu": {
+   "recipe": "47eef18bec94",
+   "sa": "मुझे भूक लगी है आज खाने में क्या बना है",
+   "kn": "ಮುಜೇ ಭೂಖ್ ಲಗಿ ಹೆ. ಆಜ್ ಖಾನೆ ಮೇ ಕ್ಯಾ ಬನಾ ಹೆ?"
+  },
+  "tune/unrelated/hindi-word-sarvada/ritu": {
+   "recipe": "47eef18bec94",
+   "sa": "मुझे भूक लगी है आज खाने में क्या बना है",
+   "kn": "ಮುಜೇ ಭೂಖ್ ಲಗಿ ಹೆ. ಆಜ್ ಖಾನೆ ಮೇ ಕ್ಯಾ ಬನಾ ಹೆ?"
+  },
+  "held/unrelated/english-line-0/ratan": {
+   "recipe": "20e07de88305",
+   "sa": "ऐ डू नॉट वाण्ट् टू डू दिस् ऐ वाण्ट् टू वॉच् कार्टून्स्",
+   "kn": "ಐ ಡು ನಾಟ್ ವಾಂಟ್ ಟು ಡು ದಿಸ್ ಐ ವಾಂಟ್ ಟು ವಾಚ್ ಕಾರ್ಟೂನ್ಸ್"
+  },
+  "held/unrelated/english-line-2/ratan": {
+   "recipe": "20e07de88305",
+   "sa": "ऐ डू नॉट वाण्ट् टू डू दिस् ऐ वाण्ट् टू वॉच् कार्टून्स्",
+   "kn": "ಐ ಡು ನಾಟ್ ವಾಂಟ್ ಟು ಡು ದಿಸ್ ಐ ವಾಂಟ್ ಟು ವಾಚ್ ಕಾರ್ಟೂನ್ಸ್"
+  },
+  "held/unrelated/english-full/ratan": {
+   "recipe": "20e07de88305",
+   "sa": "ऐ डू नॉट वाण्ट् टू डू दिस् ऐ वाण्ट् टू वॉच् कार्टून्स्",
+   "kn": "ಐ ಡು ನಾಟ್ ವಾಂಟ್ ಟು ಡು ದಿಸ್ ಐ ವಾಂಟ್ ಟು ವಾಚ್ ಕಾರ್ಟೂನ್ಸ್"
+  },
+  "held/unrelated/english-word-sarvada/ratan": {
+   "recipe": "20e07de88305",
+   "sa": "ऐ डू नॉट वाण्ट् टू डू दिस् ऐ वाण्ट् टू वॉच् कार्टून्स्",
+   "kn": "ಐ ಡು ನಾಟ್ ವಾಂಟ್ ಟು ಡು ದಿಸ್ ಐ ವಾಂಟ್ ಟು ವಾಚ್ ಕಾರ್ಟೂನ್ಸ್"
+  },
+  "tune/silence/silence": {
+   "recipe": "17dee3a93c49",
+   "sa": "आम्",
+   "kn": "ಹ್ಞೂ"
+  },
+  "tune/silence/hiss": {
+   "recipe": "9dacdc3547db",
+   "sa": "",
+   "kn": ""
+  },
+  "held/silence/hum": {
+   "recipe": "54a2df9cc4a8",
+   "sa": "",
+   "kn": ""
+  }
+ }
+}
