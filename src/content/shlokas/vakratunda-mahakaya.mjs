@@ -14,7 +14,7 @@ const units = [
   { id: 'sarvada', sa: 'सर्वदा', kn: 'ಸರ್ವದಾ', roman: 'sarvadā', en: 'Always.', hi: 'हमेशा।' },
 ];
 const lines = [[0, 1], [2, 3], [4, 5], [6, 7]];
-// One popular telling of an old story. Details differ from family to family.
+// One popular telling of an old story. Details differ from family to family; docs/SOURCES.md has the details.
 const story = {
   story1: [
     beat('soft', "Come close. I'll tell you an old, old story.", 'पास आओ। तुम्हें एक बहुत पुरानी कहानी सुनाता हूँ।', 0.8, { do: 'lean', show: 'moon' }),
@@ -35,7 +35,7 @@ const story = {
   ],
   story5: [
     beat('soft', 'Ganesha closed his eyes, and thought.', 'गणेश ने आँखें बंद कीं, और सोचा।', 1, { show: 'think' }),
-    beat('wonder', 'Then, slowly, he walked around his mother and father.', 'फिर, धीरे-धीरे, उन्होंने अपने माता-पिता का चक्कर लगाया।', 0.8, { show: 'circle' }),
+    beat('wonder', 'Then he joined his hands, and walked around his mother and father. Seven times!', 'फिर हाथ जोड़कर, उन्होंने अपने माता-पिता के सात चक्कर लगाए। पूरे सात!', 1.8, { show: 'circle' }),
     beat('soft', 'And he said, you are my whole world.', 'और बोले, आप ही मेरी पूरी दुनिया हैं।', 1.3, { do: 'nod', show: 'world' }),
   ],
   story6: [
@@ -53,14 +53,20 @@ const story = {
     beat('soft', 'It is yours now.', 'अब यह तुम्हारा है।', 0.4),
   ],
 };
+const about = {
+  when: { en: 'Before you begin something new', hi: 'कुछ भी नया शुरू करने से पहले' },
+  why: { en: 'To ask for a path without obstacles', hi: 'ताकि रास्ते की रुकावटें दूर हों' },
+  how: { en: 'Join your hands, and think of what you are starting', hi: 'हाथ जोड़ो, और अपने नए काम को याद करो' },
+};
 const opening = ['story1', 'story2', 'story3', 'story4', 'story5', 'story6', 'bridge'];
 // The only facts Gannu may use when a child asks a question.
 const facts = [
   'The shloka is a prayer to Ganesha.',
   'In one old story, Ganesha and his brother Kartikeya had a race around the world.',
   'In that race, Kartikeya flew away on his peacock.',
-  'In that race, Ganesha walked around his mother Parvati and father Shiva, and said they were his whole world.',
+  'In that race, Ganesha walked around his mother Parvati and father Shiva seven times, and said they were his whole world.',
   'Ganesha won that race.',
+  'In the Shiva Purana, the winner of the race would be the first to get married. Some families say the prize was a special fruit.',
   'Ganesha rides a mouse, and Kartikeya rides a peacock.',
   'People often say it before starting something new.',
   'Vakratunda means the one with the curved trunk. Mahakaya means the one with a great body.',
@@ -68,4 +74,4 @@ const facts = [
   'Nirvighnam kuru me deva means: O God, please clear away obstacles for me.',
   'Sarvakaryeshu sarvada means in everything I do, always.',
 ];
-export default { id: 'vakratunda-mahakaya', title: { en: 'Vakratunda Mahakaya', hi: 'वक्रतुण्ड महाकाय' }, units, lines, opening, story, facts };
+export default { id: 'vakratunda-mahakaya', title: { en: 'Vakratunda Mahakaya', hi: 'वक्रतुण्ड महाकाय' }, about, units, lines, opening, story, facts };
