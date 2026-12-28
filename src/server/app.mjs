@@ -32,6 +32,7 @@ export function createApp({ sarvam, publicDir, log = console, perMinute = 40, da
     return cleanWav(await readBody(req, MAX_WAV_BYTES));
   }
 
+  const menu = [...shlokas.values()].map(({ id, title, about, languages }) => ({ id, title, about, languages }));
   const actions = {
     async lesson(req, shloka) {
       allowOnly(req, 'GET', 'HEAD');
@@ -46,7 +47,8 @@ export function createApp({ sarvam, publicDir, log = console, perMinute = 40, da
     },
     async ask(req, shloka, { url }) {
       allowOnly(req, 'POST');
-      const lang = url.searchParams.get('lang') === 'hi' ? 'hi' : 'en';
+      const asked = url.searchParams.get('lang');
+      const lang = shloka.languages.includes(asked) ? asked : shloka.languages[0];
       const wav = await recording(req);
       return isSilent(wav) ? { heard: false } : answerQuestion(guarded, shloka, lang, wav);
     },
@@ -55,6 +57,7 @@ export function createApp({ sarvam, publicDir, log = console, perMinute = 40, da
   async function api(req, url) {
     const [action, id, part, ...rest] = url.pathname.split('/').slice(2);
     if (action === 'health' && id === undefined) { allowOnly(req, 'GET', 'HEAD'); return { ok: true }; }
+    if (action === 'lessons' && id === undefined) { allowOnly(req, 'GET', 'HEAD'); return menu; }
     const run = Object.hasOwn(actions, action) ? actions[action] : null;
     if (!run || rest.length || (part !== undefined && action !== 'check')) throw new HttpError(404, 'Not found');
     const shloka = shlokas.get(id);

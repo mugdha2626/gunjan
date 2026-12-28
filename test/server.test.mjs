@@ -20,6 +20,22 @@ withApp('lesson hides the private facts', {}, async ({ get }) => {
   assert.equal(lesson.facts, undefined);
 });
 
+withApp('the menu lists every mantra with when, why and how in each of its languages', {}, async ({ get }) => {
+  const menu = await (await get('/api/lessons')).json();
+  assert.deepEqual(menu.map((m) => m.id), ['vakratunda-mahakaya', 'gayatri-mantra', 'guru-brahma']);
+  for (const m of menu) for (const lang of m.languages) for (const words of [m.title, m.about.when, m.about.why, m.about.how]) assert.ok(words[lang], `${m.id} ${lang}`);
+  assert.equal(menu[0].story, undefined);
+});
+
+test('ask answers in Marathi only where the mantra has it', async () => {
+  const sarvam = fakeSarvam();
+  const site = await startApp({ sarvam });
+  try {
+    await site.post(`${ASK}?lang=mr`); assert.equal(sarvam.calls.at(-1)[2], 'mr-IN');
+    await site.post('/api/ask/guru-brahma?lang=mr'); assert.equal(sarvam.calls.at(-1)[2], 'hi-IN');
+  } finally { await site.stop(); }
+});
+
 withApp('health answers without calling Sarvam', { dailyCalls: 0 }, async ({ get }) => {
   assert.deepEqual(await (await get('/api/health')).json(), { ok: true });
 });
