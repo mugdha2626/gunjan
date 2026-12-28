@@ -4,7 +4,7 @@ import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { shlokas } from '../src/content/index.mjs';
 import { createSarvam } from '../src/sarvam/client.mjs';
-import { align } from '../src/scoring/score.mjs';
+import { align, score } from '../src/scoring/score.mjs';
 import { sounds } from '../src/scoring/sounds.mjs';
 import { root, sarvamKey } from '../src/server/config.mjs';
 import { moods } from '../src/content/voice.mjs';
@@ -48,9 +48,18 @@ async function speech({ path, language, beats }) {
   await writeFile(file, await encode(pcm));
   speechCues[path] = starts;
 }
-async function word({ path, text }) {
+/** Records a slow word, listens back, and keeps the first take that Sarvam hears correctly. */
+async function word({ path, text, unit }) {
   const file = join(out, path);
-  if (!(await done([file]))) await writeFile(file, await sarvam.speak(text, 'kn-IN', { pace: 0.7, codec: 'mp3' }));
+  if (await done([file])) return;
+  // A little silence first, so the opening consonant is never swallowed.
+  for (let take = 0; take < 5; take++) {
+    const pcm = trim(await decode(await sarvam.speak(text, 'kn-IN', { pace: 0.7 + take * 0.04 })));
+    const mp3 = await encode(stitch([{ pcm: new Int16Array(0), pause: 0.12 }, { pcm, pause: 0.15 }]).pcm);
+    const [sa, kn] = await Promise.all(['sa-IN', 'kn-IN'].map((l) => sarvam.transcribe(mp3, l)));
+    if (score([unit], sa.text, kn.text).words[0]?.result === 'good') { await writeFile(file, mp3); return; }
+  }
+  throw new Error(`No clear take of ${path}. Run this again.`);
 }
 
 /** Chant clips and their timings are made together, so they always match. The full shloka joins the lines, with breaths. */
