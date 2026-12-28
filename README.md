@@ -1,40 +1,85 @@
-# Gunjan
+# गुंजन · Gunjan
 
-Gunjan teaches children aged 6 to 10 to chant a Sanskrit shloka and understand it. Gannu, a gentle elephant, chants a line. The child chants it back. Gunjan listens, finds the word that slipped, and helps with just that word. Every word comes with its meaning, and the child can ask Gannu questions aloud.
+**A mantra teacher for children that really listens.** Gannu the elephant tells a story, chants a line, and hears the child chant it back. If one word slips, he helps with just that word. And with every word the child gets right, the world on screen comes alive.
 
-Children choose from three mantras. Each has its own story, world and meaning, and says when, why and how to chant it.
+![A dark river turns into a golden sunrise, one chanted word at a time](docs/images/sunrise.gif)
 
-| Mantra | When | Story | Languages |
-|---|---|---|---|
-| Vakratunda Mahakaya | Before starting something new | Ganesha's race around the world | Hindi, English, Marathi |
-| Gayatri Mantra | In the morning | The proud king who became the sage Vishvamitra | Hindi, English |
-| Guru Brahma | Before studying | Aruni, who saved his teacher's field | Hindi, English |
+*The Gayatri Mantra is a prayer to the rising sun. So in Gunjan, the child's chanting makes the sun rise.*
 
-A regional language is added only where a mantra is especially loved, so nothing is recorded that won't be used.
+Built on [Sarvam AI](https://www.sarvam.ai) for the Sarvam Year-End Hackathon, in the **Learn a New Skill** track.
 
-> **Status:** three full lessons work. They have been tested with recorded voices, not yet with children.
+## Why Gunjan
 
-## How it listens
+Many children learn shlokas by copying sounds. A recording can't tell them which word they got wrong, or what any of it means. Gunjan does both, in the child's own language and out loud, so even a child who can't read yet can follow along.
 
-Speech recognition is built to tidy up what people say. That is a problem for a teacher: a child who sings *sarvada* with a short ending may still be written down as having sung *sarvadā*.
+## How a lesson goes
 
-So Gunjan sends each recording to Sarvam's speech recognition twice, as Sanskrit and as Kannada. In our tests the Sanskrit reading was steadier, and the Kannada one kept some small slips that the Sanskrit one corrected. Both are turned into sounds and compared with the shloka, word by word. This comparison is ordinary code, not an AI's opinion.
+1. **Choose a mantra.** Three lanterns, each with its own world, and when, why and how to chant it.
+2. **Hear its story.** Shadow puppets act it out inside a glowing moon.
+3. **Listen, then chant.** Each word lights up as Gannu chants it. Then it's the child's turn.
+4. **Fix one word, not the whole line.** Gannu says kindly what slipped, chants that word slowly, and listens again.
+5. **Learn what it means.** Every word is explained, and changes the scene to match its meaning.
+6. **Chant it all, then ask anything.** The child can ask Gannu a question aloud and hear the answer.
 
-[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) has the full picture.
-
-## What it uses from Sarvam
-
-| Product | Model | Used for |
+| Choose a mantra | Hear its story | Chant along |
 | --- | --- | --- |
-| Speech to text | Saaras v4 (`saaras:v4`, verbatim mode) | Hearing each chant twice, as Sanskrit and Kannada. Hearing a child's question, with the language detected automatically. Timing each word in the recorded chants. |
-| Text to speech | Bulbul v4 Flash (`bulbul:v4-flash`) | One voice for all of Gannu's chanting, teaching and answers. The chants are written in Kannada script, which keeps the final "a" (*deva*, not *dev*). |
-| Chat | Sarvam 105B (`sarvam-105b-conversations`) | Answering questions in two short sentences, told to use only a fixed list of facts about the shloka. |
+| ![Three lanterns to choose from, above a dark river](docs/images/choose.png) | ![Ganesha tells his parents they are his whole world](docs/images/story.png) | ![A line of Guru Brahma, with the word being chanted lit up](docs/images/chant.png) |
 
-The lesson's chants, meanings and story are recorded in advance. Sarvam is called live only to check a chant (2 calls) or answer a question (up to 3 calls). Near-silent recordings are not sent at all.
+## Three mantras, three worlds
+
+| Mantra | When to chant it | The story | What chanting does | Languages |
+| --- | --- | --- | --- | --- |
+| **Vakratunda Mahakaya** | Before starting something new | Ganesha's race around the world | Lights up a dark, stony path | Hindi, English, Marathi |
+| **Gayatri Mantra** | In the morning | The proud king who became the sage Vishvamitra | Brings sunrise to a sleeping river | Hindi, English |
+| **Guru Brahma** | Before studying | Aruni, who saved his teacher's field | Grows one seed into a great banyan | Hindi, English |
+
+Vakratunda Mahakaya also speaks Marathi, because Ganesha is so loved in Maharashtra. The stories draw on the Mahabharata, the Ramayana and the Shiva Purana. [docs/SOURCES.md](docs/SOURCES.md) shows what comes from where.
+
+## The hard part: hearing a tiny slip
+
+Speech recognition is built to tidy up what people say. For a teacher, that's a problem. A child who chants *sarvada* with a short ending may be written down as having said *sarvadā*, and the slip disappears.
+
+**So Gunjan listens twice.** It sends the same recording to Sarvam as Sanskrit and as Kannada. In our tests, the Sanskrit reading was steadier, and the Kannada one kept small slips that the Sanskrit one had corrected.
+
+```mermaid
+flowchart LR
+    A[Child chants a line] --> B[Saaras hears Sanskrit]
+    A --> C[Saaras hears Kannada]
+    B --> D[Both become sounds]
+    C --> D
+    D --> E[Compared with the shloka, word by word]
+    E --> F[Gannu helps with the one word that slipped]
+```
+
+The comparison is ordinary code, not an AI's opinion, so the same reading always gets the same result.
+
+**We measured it.** On Vakratunda Mahakaya, with computer-made voices and recordings kept aside until the end:
+
+| | Result |
+| --- | --- |
+| Correct chants accepted | **76 of 78** |
+| Wrong, skipped or swapped words caught | **16 of 16** |
+| All mistakes caught, down to a single vowel | **31 of 39** |
+
+Run `node eval/run.mjs` to see every number yourself. It needs no key.
+
+## Powered by Sarvam
+
+| Product | Model | What it does in Gunjan |
+| --- | --- | --- |
+| **Speech to text** | Saaras v4 (`saaras:v4`, verbatim) | Hears every chant twice. Understands spoken questions, and detects their language. Times each word, so it lights up as it's chanted. |
+| **Text to speech** | Bulbul v4 Flash (`bulbul:v4-flash`) | Gives Gannu one warm voice for chanting, stories and answers in Sanskrit, Hindi, English and Marathi. Pace, pitch and expression change with the mood of each line. |
+| **Chat** | Sarvam 105B (`sarvam-105b-conversations`) | Answers children's questions in short, simple sentences, guided by a fixed list of facts about each mantra. |
+
+**A trick we found:** we send Bulbul the Sanskrit in Kannada script. That keeps the final "a" that Hindi speech drops, so *deva* stays *deva* and doesn't become *dev*.
+
+**Gunjan checks its own voice too.** We played every recorded chant line back to Sarvam, and it heard the right words each time.
+
+**It's light on credits.** Stories and chants are recorded in advance. A live chant uses 2 Sarvam calls, a question uses up to 3, and near-silent recordings aren't sent at all.
 
 ## Run it
 
-You need [Node.js](https://nodejs.org) 20.12 or newer and a [Sarvam API key](https://indus.sarvam.ai/key-management). There is nothing to install.
+You need [Node.js](https://nodejs.org) 20.12 or newer and a [Sarvam API key](https://indus.sarvam.ai/key-management). There are no packages to install.
 
 ```sh
 cp .env.example .env    # then add your key to .env
@@ -49,45 +94,34 @@ docker build -t gunjan .
 docker run --rm -p 4321:4321 --env-file .env -e HOST=0.0.0.0 gunjan
 ```
 
-[.env.example](.env.example) explains every setting. By default the server stops calling Sarvam after 600 calls in a day, to protect your credits. When hosting, serve it over HTTPS: browsers only allow the microphone on secure pages.
+[.env.example](.env.example) explains every setting, including the daily limit that protects your credits. When you host it, use HTTPS, because browsers only allow the microphone on secure pages.
 
-## Add a shloka
+## For parents
 
-1. Copy `src/content/shlokas/vakratunda-mahakaya.mjs` to a new file. Give it a new `id`, and fill in the words, lines, meanings, story and facts.
-2. Add it to the list in `src/content/index.mjs`. For a regional language, add a file like `src/content/marathi/vakratunda-mahakaya.mjs`.
-3. Draw its world in `public/js/scenes` and its story in `public/js/scenes/tales`, and list it in `public/js/scenes/index.js`. `npm test` tells you if a picture or a translation is missing.
-4. Run `npm run audio` to record it in Gannu's voice. This needs ffmpeg and uses Sarvam credits. It keeps clips that already exist, so delete a clip first if you change its words.
-5. Listen to every clip. Ask someone who knows Sanskrit to check the words and meanings.
+- **Recordings aren't saved.** Gunjan's server keeps a child's voice in memory only while checking it.
+- **They are sent to Sarvam AI** to be understood, under Sarvam's own terms.
+- **No accounts, cookies, ads or analytics.** The browser remembers only the chosen language and mantra.
 
-## Where the mantras and stories come from
+## Under the hood
 
-[docs/SOURCES.md](docs/SOURCES.md) lists the texts behind each mantra, story and drawing, what we simplified for children, and how the pronunciation was checked.
+One small Node.js server and plain JavaScript in the browser, with **no dependencies**. Every scene is hand-coded SVG. [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) explains the design.
 
-## What it can't do yet
-
-- **It has not been tested with real children.** The scoring was built and tested with computer-made voices.
-- **It can't check breathy sounds.** *gh* and *g*, or *bh* and *b*, are not told apart, so a child is never corrected on them. The other pairs like these (*kh*/*k*, *dh*/*d* and so on) are treated the same way, as are long and short *i* and *u*.
-- **It checks words, not music.** Melody, rhythm and pace are not judged.
-- **A Sanskrit expert has not reviewed the meanings yet.**
-- **Gannu's answers are written by AI.** Gannu is told to stay within the fixed facts, but could still make a mistake.
-- **The two newer mantras have had less testing.** The full scoring evaluation covers *Vakratunda Mahakaya*. The others were checked with three computer-made voices.
-- **A native speaker has not reviewed the Marathi yet.**
-
-`node eval/run.mjs` replays saved transcripts through the scoring, so you can see how it does.
-
-## Privacy
-
-- This server holds a child's recording in memory while checking it. It never saves the recording to disk, and never logs the recording or the child's words.
-- Recordings and questions are sent to Sarvam AI to be understood. What Sarvam does with them is set by its own terms, so read those before using Gunjan with children.
-- The server has no accounts, cookies or analytics. It keeps visitors' network addresses in memory to limit how often each can try, and clears them when someone tries again after a minute has passed.
-
-## Find your way around
-
-| Folder | What is in it |
+| Folder | What's in it |
 | --- | --- |
-| `src/content` | The shlokas, and what Gannu says |
-| `src/scoring` | Turning text into sounds and finding slips |
+| `src/content` | The mantras, meanings, stories and facts |
+| `src/scoring` | Turning speech into sounds, and finding slips |
 | `src/sarvam` | The Sarvam client |
 | `src/server` | The web server and its limits |
-| `public` | The app itself: lesson flow, scenes, puppet story and the recorded voice |
+| `public` | The app: lessons, scenes, puppets and recorded voice |
 | `scripts`, `eval` | Recording the voice, and measuring the scoring |
+
+<details>
+<summary><b>Add your own mantra</b></summary>
+
+1. Copy `src/content/shlokas/vakratunda-mahakaya.mjs`. Give it a new `id`, and fill in the words, meanings, story and facts.
+2. Add it to `src/content/index.mjs`. For a regional language, add a file like `src/content/marathi/vakratunda-mahakaya.mjs`.
+3. Draw its world in `public/js/scenes` and its story in `public/js/scenes/tales`, then list it in `public/js/scenes/index.js`. `npm test` tells you if a picture or translation is missing.
+4. Run `npm run audio` to record it in Gannu's voice. This needs ffmpeg and uses Sarvam credits. Clips that already exist are kept.
+5. Listen to every clip, and ask someone who knows Sanskrit to check it.
+
+</details>
