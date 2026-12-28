@@ -1,4 +1,128 @@
 {
+ "gayatri-mantra/bridge.en.mp3": [
+  0,
+  7.08,
+  10.43
+ ],
+ "gayatri-mantra/bridge.hi.mp3": [
+  0,
+  7.74,
+  10.78
+ ],
+ "gayatri-mantra/end.en.mp3": [
+  0,
+  3.3,
+  8.07
+ ],
+ "gayatri-mantra/end.hi.mp3": [
+  0,
+  3.94,
+  7.81
+ ],
+ "gayatri-mantra/mean-bhargodevasya.en.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-bhargodevasya.hi.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-bhurbhuvahsvah.en.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-bhurbhuvahsvah.hi.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-dhimahi.en.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-dhimahi.hi.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-dhiyoyonah.en.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-dhiyoyonah.hi.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-om.en.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-om.hi.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-prachodayat.en.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-prachodayat.hi.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-tatsavitur.en.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-tatsavitur.hi.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-varenyam.en.mp3": [
+  0
+ ],
+ "gayatri-mantra/mean-varenyam.hi.mp3": [
+  0
+ ],
+ "gayatri-mantra/story1.en.mp3": [
+  0,
+  4.46
+ ],
+ "gayatri-mantra/story1.hi.mp3": [
+  0,
+  5.11
+ ],
+ "gayatri-mantra/story2.en.mp3": [
+  0,
+  5.44,
+  11.16
+ ],
+ "gayatri-mantra/story2.hi.mp3": [
+  0,
+  5.67,
+  12.31
+ ],
+ "gayatri-mantra/story3.en.mp3": [
+  0,
+  5.8,
+  10.78
+ ],
+ "gayatri-mantra/story3.hi.mp3": [
+  0,
+  6.11,
+  10.02
+ ],
+ "gayatri-mantra/story4.en.mp3": [
+  0,
+  6.43
+ ],
+ "gayatri-mantra/story4.hi.mp3": [
+  0,
+  6.36
+ ],
+ "gayatri-mantra/story5.en.mp3": [
+  0,
+  4.02,
+  9.69
+ ],
+ "gayatri-mantra/story5.hi.mp3": [
+  0,
+  4.62,
+  11.04
+ ],
+ "gayatri-mantra/story6.en.mp3": [
+  0,
+  5.97,
+  13.01
+ ],
+ "gayatri-mantra/story6.hi.mp3": [
+  0,
+  7.94,
+  14.73
+ ],
  "guide/close.en.mp3": [
   0,
   3.06
@@ -6,6 +130,10 @@
  "guide/close.hi.mp3": [
   0,
   1.98
+ ],
+ "guide/close.mr.mp3": [
+  0,
+  2.67
  ],
  "guide/good1.en.mp3": [
   0,
@@ -15,6 +143,10 @@
   0,
   1.23
  ],
+ "guide/good1.mr.mp3": [
+  0,
+  1.12
+ ],
  "guide/good2.en.mp3": [
   0,
   1.19
@@ -23,13 +155,21 @@
   0,
   0.67
  ],
+ "guide/good2.mr.mp3": [
+  0,
+  0.69
+ ],
  "guide/good3.en.mp3": [
   0,
-  0.94
+  0.92
  ],
  "guide/good3.hi.mp3": [
   0,
-  1.14
+  1.55
+ ],
+ "guide/good3.mr.mp3": [
+  0,
+  1.35
  ],
  "guide/hello.en.mp3": [
   0,
@@ -39,6 +179,10 @@
   0,
   1.12
  ],
+ "guide/hello.mr.mp3": [
+  0,
+  1.24
+ ],
  "guide/later.en.mp3": [
   0,
   2.13
@@ -47,10 +191,17 @@
   0,
   1.43
  ],
+ "guide/later.mr.mp3": [
+  0,
+  1.92
+ ],
  "guide/listen.en.mp3": [
   0
  ],
  "guide/listen.hi.mp3": [
+  0
+ ],
+ "guide/listen.mr.mp3": [
   0
  ],
  "guide/long.en.mp3": [
@@ -61,10 +212,17 @@
   0,
   1.96
  ],
+ "guide/long.mr.mp3": [
+  0,
+  2.52
+ ],
  "guide/meaning.en.mp3": [
   0
  ],
  "guide/meaning.hi.mp3": [
+  0
+ ],
+ "guide/meaning.mr.mp3": [
   0
  ],
  "guide/missing.en.mp3": [
@@ -75,16 +233,26 @@
   0,
   2.28
  ],
+ "guide/missing.mr.mp3": [
+  0,
+  2.22
+ ],
  "guide/next.en.mp3": [
   0
  ],
  "guide/next.hi.mp3": [
   0
  ],
+ "guide/next.mr.mp3": [
+  0
+ ],
  "guide/turn.en.mp3": [
   0
  ],
  "guide/turn.hi.mp3": [
+  0
+ ],
+ "guide/turn.mr.mp3": [
   0
  ],
  "guide/unheard.en.mp3": [
@@ -95,13 +263,151 @@
   0,
   3.27
  ],
+ "guide/unheard.mr.mp3": [
+  0,
+  2.39
+ ],
  "guide/whole.en.mp3": [
   0,
-  2.87
+  2.66
  ],
  "guide/whole.hi.mp3": [
   0,
-  2.64
+  3.01
+ ],
+ "guide/whole.mr.mp3": [
+  0,
+  2.88
+ ],
+ "guru-brahma/bridge.en.mp3": [
+  0,
+  6.24,
+  10.01
+ ],
+ "guru-brahma/bridge.hi.mp3": [
+  0,
+  7.16,
+  10.54
+ ],
+ "guru-brahma/end.en.mp3": [
+  0,
+  7.26,
+  9.71
+ ],
+ "guru-brahma/end.hi.mp3": [
+  0,
+  5.77,
+  7.99
+ ],
+ "guru-brahma/mean-guruhsakshat.en.mp3": [
+  0
+ ],
+ "guru-brahma/mean-guruhsakshat.hi.mp3": [
+  0
+ ],
+ "guru-brahma/mean-gururbrahma.en.mp3": [
+  0
+ ],
+ "guru-brahma/mean-gururbrahma.hi.mp3": [
+  0
+ ],
+ "guru-brahma/mean-gururdevo.en.mp3": [
+  0
+ ],
+ "guru-brahma/mean-gururdevo.hi.mp3": [
+  0
+ ],
+ "guru-brahma/mean-gururvishnuh.en.mp3": [
+  0
+ ],
+ "guru-brahma/mean-gururvishnuh.hi.mp3": [
+  0
+ ],
+ "guru-brahma/mean-maheshvarah.en.mp3": [
+  0
+ ],
+ "guru-brahma/mean-maheshvarah.hi.mp3": [
+  0
+ ],
+ "guru-brahma/mean-namah.en.mp3": [
+  0
+ ],
+ "guru-brahma/mean-namah.hi.mp3": [
+  0
+ ],
+ "guru-brahma/mean-parabrahma.en.mp3": [
+  0
+ ],
+ "guru-brahma/mean-parabrahma.hi.mp3": [
+  0
+ ],
+ "guru-brahma/mean-tasmaishrigurave.en.mp3": [
+  0
+ ],
+ "guru-brahma/mean-tasmaishrigurave.hi.mp3": [
+  0
+ ],
+ "guru-brahma/story1.en.mp3": [
+  0,
+  4.68,
+  10.65
+ ],
+ "guru-brahma/story1.hi.mp3": [
+  0,
+  4.81,
+  11.14
+ ],
+ "guru-brahma/story2.en.mp3": [
+  0,
+  3.01,
+  7.32
+ ],
+ "guru-brahma/story2.hi.mp3": [
+  0,
+  2.89,
+  6.75
+ ],
+ "guru-brahma/story3.en.mp3": [
+  0,
+  4.43,
+  8.57
+ ],
+ "guru-brahma/story3.hi.mp3": [
+  0,
+  4.68,
+  9.64
+ ],
+ "guru-brahma/story4.en.mp3": [
+  0,
+  3.74,
+  6.71
+ ],
+ "guru-brahma/story4.hi.mp3": [
+  0,
+  4.75,
+  7.41
+ ],
+ "guru-brahma/story5.en.mp3": [
+  0,
+  3.99,
+  8.21
+ ],
+ "guru-brahma/story5.hi.mp3": [
+  0,
+  3.49,
+  7.22
+ ],
+ "guru-brahma/story6.en.mp3": [
+  0,
+  7.86,
+  13.39,
+  19.55
+ ],
+ "guru-brahma/story6.hi.mp3": [
+  0,
+  8.8,
+  14.43,
+  19.12
  ],
  "vakratunda-mahakaya/bridge.en.mp3": [
   0,
@@ -113,6 +419,11 @@
   5.88,
   8.88
  ],
+ "vakratunda-mahakaya/bridge.mr.mp3": [
+  0,
+  5.48,
+  8.42
+ ],
  "vakratunda-mahakaya/end.en.mp3": [
   0,
   4.46,
@@ -123,10 +434,18 @@
   4.51,
   8.55
  ],
+ "vakratunda-mahakaya/end.mr.mp3": [
+  0,
+  4.3,
+  8.66
+ ],
  "vakratunda-mahakaya/mean-kurumedeva.en.mp3": [
   0
  ],
  "vakratunda-mahakaya/mean-kurumedeva.hi.mp3": [
+  0
+ ],
+ "vakratunda-mahakaya/mean-kurumedeva.mr.mp3": [
   0
  ],
  "vakratunda-mahakaya/mean-mahakaya.en.mp3": [
@@ -135,10 +454,16 @@
  "vakratunda-mahakaya/mean-mahakaya.hi.mp3": [
   0
  ],
+ "vakratunda-mahakaya/mean-mahakaya.mr.mp3": [
+  0
+ ],
  "vakratunda-mahakaya/mean-nirvighnam.en.mp3": [
   0
  ],
  "vakratunda-mahakaya/mean-nirvighnam.hi.mp3": [
+  0
+ ],
+ "vakratunda-mahakaya/mean-nirvighnam.mr.mp3": [
   0
  ],
  "vakratunda-mahakaya/mean-samaprabha.en.mp3": [
@@ -147,10 +472,16 @@
  "vakratunda-mahakaya/mean-samaprabha.hi.mp3": [
   0
  ],
+ "vakratunda-mahakaya/mean-samaprabha.mr.mp3": [
+  0
+ ],
  "vakratunda-mahakaya/mean-sarvada.en.mp3": [
   0
  ],
  "vakratunda-mahakaya/mean-sarvada.hi.mp3": [
+  0
+ ],
+ "vakratunda-mahakaya/mean-sarvada.mr.mp3": [
   0
  ],
  "vakratunda-mahakaya/mean-sarvakaryeshu.en.mp3": [
@@ -159,16 +490,25 @@
  "vakratunda-mahakaya/mean-sarvakaryeshu.hi.mp3": [
   0
  ],
+ "vakratunda-mahakaya/mean-sarvakaryeshu.mr.mp3": [
+  0
+ ],
  "vakratunda-mahakaya/mean-suryakoti.en.mp3": [
   0
  ],
  "vakratunda-mahakaya/mean-suryakoti.hi.mp3": [
   0
  ],
+ "vakratunda-mahakaya/mean-suryakoti.mr.mp3": [
+  0
+ ],
  "vakratunda-mahakaya/mean-vakratunda.en.mp3": [
   0
  ],
  "vakratunda-mahakaya/mean-vakratunda.hi.mp3": [
+  0
+ ],
+ "vakratunda-mahakaya/mean-vakratunda.mr.mp3": [
   0
  ],
  "vakratunda-mahakaya/story1.en.mp3": [
@@ -181,6 +521,11 @@
   5.41,
   10.24
  ],
+ "vakratunda-mahakaya/story1.mr.mp3": [
+  0,
+  4.38,
+  9.87
+ ],
  "vakratunda-mahakaya/story2.en.mp3": [
   0,
   2.98
@@ -188,6 +533,10 @@
  "vakratunda-mahakaya/story2.hi.mp3": [
   0,
   3.09
+ ],
+ "vakratunda-mahakaya/story2.mr.mp3": [
+  0,
+  3.23
  ],
  "vakratunda-mahakaya/story3.en.mp3": [
   0,
@@ -197,6 +546,10 @@
   0,
   3.65
  ],
+ "vakratunda-mahakaya/story3.mr.mp3": [
+  0,
+  3.51
+ ],
  "vakratunda-mahakaya/story4.en.mp3": [
   0,
   4.13
@@ -205,15 +558,24 @@
   0,
   4.67
  ],
+ "vakratunda-mahakaya/story4.mr.mp3": [
+  0,
+  4.74
+ ],
  "vakratunda-mahakaya/story5.en.mp3": [
   0,
-  4.27,
-  8.96
+  4.16,
+  11.48
  ],
  "vakratunda-mahakaya/story5.hi.mp3": [
   0,
-  4.12,
-  9.8
+  3.8,
+  12.04
+ ],
+ "vakratunda-mahakaya/story5.mr.mp3": [
+  0,
+  4.08,
+  11.82
  ],
  "vakratunda-mahakaya/story6.en.mp3": [
   0,
@@ -222,5 +584,9 @@
  "vakratunda-mahakaya/story6.hi.mp3": [
   0,
   2.08
+ ],
+ "vakratunda-mahakaya/story6.mr.mp3": [
+  0,
+  2.19
  ]
 }
