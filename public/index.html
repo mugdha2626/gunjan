@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gunjan: chant a shloka with Gannu</title>
-<meta name="description" content="Gannu the elephant teaches children a shloka, listens to them chant, and brings every word to life.">
+<title>Gunjan: chant with Gannu</title>
+<meta name="description" content="Gannu the elephant teaches children Sanskrit mantras, listens to them chant, and brings every word to life.">
 <meta name="theme-color" content="#1b1b58">
 <link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/css/worlds.css">
 <script type="module" src="/js/main.js"></script>
 </head>
 <body data-view="home">
@@ -14,14 +15,18 @@
 <header>
   <button id="home" class="quiet" type="button"></button>
   <ol id="mala" aria-label="Progress"></ol>
-  <button id="lang" class="quiet" type="button"></button>
+  <div id="langs" role="group" aria-label="भाषा / Language"></div>
 </header>
 <main>
   <section id="welcome">
     <h1 lang="hi">गुंजन</h1>
-    <p id="tagline"></p>
-    <button id="begin" class="big" type="button"></button>
-    <p id="parents"></p>
+    <div id="lanterns" role="group"></div>
+    <div id="chosen">
+      <h2 id="name"></h2>
+      <dl id="about"></dl>
+      <button id="begin" class="big" type="button"></button>
+      <p id="parents"></p>
+    </div>
   </section>
   <section id="lesson">
     <p id="caption" aria-live="polite"></p>

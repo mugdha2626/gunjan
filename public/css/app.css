@@ -20,7 +20,8 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; touch-action
 .skin { fill: #8f8bd6; } .skin2 { fill: #7772c0; } .nails { fill: #d9d4ff; } .wrinkles { fill: none; stroke: #6a65b4; stroke-width: 3.5; stroke-linecap: round; }
 .tail { fill: none; stroke: #7772c0; stroke-width: 11; stroke-linecap: round; }
 .leafdark { fill: #101142; } .leaf { fill: #24256e; }
-.head { transform: translateY(calc(var(--voice) * -5px)) rotate(calc(var(--voice) * -2deg)); transform-origin: 220px 150px; }
+.lid { opacity: 0; transition: opacity .5s; }
+.head { transition: rotate 1.4s ease; transform: translateY(calc(var(--voice) * -5px)) rotate(calc(var(--voice) * -2deg)); transform-origin: 220px 150px; }
 .jaw { transform: translateY(calc(var(--voice) * 11px)); }
 .ear { transform: rotate(calc(var(--ears) * 13deg)) scaleX(calc(1 + var(--ears) * .12)); transform-origin: 232px 100px; animation: flap 6s ease-in-out infinite; }
 .eye { transform-origin: 300px 126px; animation: blink 5.2s infinite; }
@@ -62,6 +63,10 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; touch-action
 [data-show=fly] [data-puppet=peacock], [data-show=seas] [data-puppet=peacock] { animation: glide 1.6s ease-in-out infinite alternate; } @keyframes glide { from { translate: -26px 16px; rotate: -7deg; } to { translate: 30px -20px; rotate: 3deg; } }
 .swell { animation: swell 2.4s linear infinite; } @keyframes swell { to { transform: translateX(-60px); } }
 .orbit { stroke-dashoffset: 0; animation: orbit 1.2s linear infinite; } @keyframes orbit { to { stroke-dashoffset: -30; } }
+.pour { animation: pour .5s linear infinite; } @keyframes pour { to { transform: translate(-22px, 70px); } }
+.rush { animation: rush .5s linear infinite; } @keyframes rush { to { transform: translateY(60px); } } .chew { animation: chew 2.4s ease-in-out infinite alternate; } @keyframes chew { to { transform: rotate(1.6deg) scale(1.02, .98); } }
+.bolt { animation: bolt 2.2s steps(1) infinite; } @keyframes bolt { 0%, 30% { opacity: 1; } 12%, 40% { opacity: 0; } } .drift { animation: bob 3s ease-in-out infinite alternate; } .kindle { animation: kindle 1.4s ease-in-out infinite alternate; } @keyframes kindle { to { transform: scale(1.5); } }
+[data-show=bless] [data-puppet=boy], [data-show=feast] [data-puppet=army] { animation: hopping .5s ease-in-out infinite alternate; } @keyframes hopping { to { translate: 0 -10px; } } [data-show=lost] [data-puppet=dust] { animation: hopping .18s linear infinite alternate; }
 .step { animation: step .5s ease-in-out infinite alternate; } @keyframes step { to { transform: translateY(-4px) rotate(1.5deg); } } [data-show=think] .step, [data-show=world] .step { animation-duration: 1.8s; }
 [data-show=won] .step { animation: cheer .45s ease-in-out infinite alternate; } @keyframes cheer { to { transform: translateY(-20px); } }
 .turning { animation: spin 24s linear infinite; } .fall { animation: fall 5.5s linear var(--d) infinite; } @keyframes fall { to { transform: translate(30px, 470px); } }
@@ -72,15 +77,24 @@ header { position: fixed; z-index: 3; inset: 0 0 auto; display: flex; align-item
 #mala { list-style: none; display: flex; align-items: center; padding: 0; }
 #mala li { width: 16px; height: 16px; border-radius: 50%; background: #6c67c6; box-shadow: 0 0 0 3px var(--night); margin: 0 5px; transition: transform .6s var(--spring), background .4s; }
 #mala li[data-state=good] { background: var(--marigold); transform: scale(1.4); } #mala li[data-state=later] { background: #f58ab0; transform: scale(1.1); }
-[data-view=home] #home, [data-view=home] #mala { visibility: hidden; }
+[data-view=home] #home, [data-view=home] #mala { display: none; }
+#langs { margin-left: auto; display: flex; border-radius: 24px; background: var(--night); padding: 4px; } #langs:empty { display: none; }
+#langs button { min-width: 48px; min-height: 44px; padding: 0 16px; border-radius: 22px; background: none; font-size: 17px; } #langs [aria-pressed=true] { background: var(--rice); color: var(--ink); font-weight: 700; }
+#langs .short, body:not([data-view=home]) #langs .full { display: none; } body:not([data-view=home]) #langs .short { display: inline; } body:not([data-view=home]) #langs button { padding: 0 8px; min-width: 44px; }
 
 /* Words and controls */
 main { position: fixed; z-index: 2; inset: auto 0 0; padding: 0 20px max(22px, env(safe-area-inset-bottom)); }
 section { display: none; flex-direction: column; align-items: center; text-align: center; }
 [data-view=home] #welcome, [data-view=lesson] #lesson, [data-view=finish] #finish { display: flex; }
 h1 { position: fixed; inset: 9vh 0 auto; pointer-events: none; font-size: clamp(76px, 21vh, 210px); line-height: 1.2; font-weight: 800; color: var(--marigold); }
-#tagline { font-size: clamp(20px, 2.8vh, 27px); max-width: 24em; margin-bottom: 18px; }
-#parents { font-size: 15px; max-width: 46em; margin-top: 16px; color: #d5d1f7; }
+/* Choosing: one lantern per mantra, and what it is for */
+#lanterns { display: flex; justify-content: center; } #lanterns button { background: none; display: flex; flex-direction: column; align-items: center; }
+#lanterns svg { width: var(--size); height: var(--size); display: block; transition: transform .5s var(--spring); transform: scale(.84); transform-origin: 50% 0; } #lanterns svg > circle { fill: var(--rice); transition: fill .3s; }
+#lanterns b { font-size: clamp(15px, 2.2vh, 20px); line-height: 1.4; padding: 3px 14px; border-radius: 18px; background: var(--night); transition: background .3s, color .3s, translate .5s var(--spring); translate: 0 calc(var(--size) * -.13); white-space: nowrap; }
+#lanterns [aria-pressed=true] svg { transform: none; } #lanterns [aria-pressed=true] svg > circle { fill: var(--marigold); } #lanterns [aria-pressed=true] b { translate: none; background: var(--marigold); color: var(--ink); }
+#chosen { width: min(1120px, 100%); background: var(--night); border-radius: 34px; padding: 18px 28px; }
+#name { font-size: clamp(26px, 4vh, 36px); line-height: 1.3; } #about { display: grid; gap: 6px 26px; text-align: left; } #about div { display: flex; gap: 10px; } #about dt { color: var(--marigold); font-weight: 700; min-width: 2.9em; } #about dd { margin: 0; }
+#parents { font-size: 14px; line-height: 1.4; color: #d5d1f7; }
 .big { min-height: 64px; padding: 8px 34px; border-radius: 34px; background: var(--marigold); color: var(--ink); font-weight: 700; font-size: 23px; box-shadow: 0 6px 0 #c26a12; transition: transform .1s, box-shadow .1s; }
 .big:active { transform: translateY(5px); box-shadow: 0 1px 0 #c26a12; } .alt { background: var(--rice); box-shadow: 0 6px 0 #bfae84; } .big.on { background: var(--lotus); color: #fff; box-shadow: 0 6px 0 #97264c; }
 #lesson, #finish { width: min(980px, 100%); margin: 0 auto; background: var(--night); border-radius: 34px; padding: 18px 24px 20px; }
@@ -99,13 +113,20 @@ h1 { position: fixed; inset: 9vh 0 auto; pointer-events: none; font-size: clamp(
 #done { font-size: clamp(28px, 4.6vh, 42px); line-height: 1.25; margin-bottom: 10px; } .row, #practise { display: flex; flex-wrap: wrap; gap: 12px 14px; justify-content: center; align-items: center; } #practise p { width: 100%; font-size: 18px; } #practise:not(:empty) { margin-bottom: 18px; }
 .chip { min-height: 54px; padding: 4px 22px; border-radius: 27px; background: #34348a; font-size: 26px; } #answer { margin-top: 14px; max-width: 34em; } #answer:empty { display: none; }
 
+@keyframes sway { from { transform: rotate(-1.6deg); } to { transform: rotate(1.6deg); } }
 @media (min-aspect-ratio: 1/1) {
+  h1 { inset: 7vh 52% auto 4%; font-size: clamp(76px, 19vh, 190px); }
+  #lanterns { --size: min(15vw, 27vh); position: fixed; top: 0; left: 49%; right: 2%; justify-content: space-around; gap: 6px; }
+  #lanterns button { transform-origin: 50% 0; } #lanterns button::before { content: ''; width: 4px; height: 17vh; margin-bottom: -8px; background: var(--rice); } #lanterns button:nth-child(2)::before { height: 23vh; } #lanterns button:nth-child(3)::before { height: 14vh; }
+  #lanterns [aria-pressed=true] { animation: sway 3.4s ease-in-out infinite alternate; }
+  #chosen { display: grid; grid: "name begin" auto "about begin" auto "parents parents" auto / 1fr auto; gap: 6px 34px; align-items: center; text-align: left; } #name { grid-area: name; } #about { grid-area: about; } #begin { grid-area: begin; } #parents { grid-area: parents; margin-top: 4px; }
   #lesson { display: none; grid: "caption controls" auto "words controls" 1fr / 1fr auto; gap: 4px 28px; min-height: 178px; padding: 16px 30px 16px 26px; width: min(1120px, 100%); }
   [data-view=lesson] #lesson { display: grid; } #lesson #caption { grid-area: caption; justify-self: center; } #words { grid-area: words; align-content: center; } #controls { grid-area: controls; margin: 0; gap: 16px; }
 }
 @media (max-aspect-ratio: 1/1) {
-  h1 { inset-block-start: 6.5vh; font-size: min(26vw, 12.5vh); } #scene { background: #1f2068; transition: background 2.4s ease; } #scene.on-samaprabha { background: #1f7a5c; } #scene > svg:first-child { height: 64%; -webkit-mask-image: linear-gradient(#000 86%, transparent); mask-image: linear-gradient(#000 86%, transparent); } body { background: var(--ink); } main { padding-inline: 10px; } #lesson, #finish { padding: 14px 12px 16px; border-radius: 28px; }
-  #controls { gap: 14px; } .side { min-width: 92px; padding: 0 12px; } #words { gap: 0 22px; } .word b { font-size: clamp(32px, 9.4vw, 54px); } .all .word b { font-size: 24px; } #mala li { width: 12px; height: 12px; margin: 0 4px; } .quiet { padding: 0 14px; } .big { font-size: 20px; padding-inline: 24px; min-height: 58px; }
+  h1 { inset-block-start: 6.5vh; font-size: min(24vw, 11vh); } #scene { background: #1f2068; transition: background 2.4s ease; } #scene.on-samaprabha { background: #1f7a5c; }
+  #lanterns { --size: min(26vw, 14vh); gap: 4px; margin-bottom: 10px; align-items: flex-start; } #lanterns button { flex: 1 1 0; min-width: 0; padding: 0; } #lanterns b { font-size: 14px; line-height: 1.25; padding: 3px 9px; white-space: normal; } #chosen { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 12px 16px 14px; border-radius: 28px; } #name { display: none; } #about { font-size: 16.5px; line-height: 1.3; gap: 3px; } #parents { font-size: 12.5px; } #langs button { font-size: 16px; padding: 0 12px; } body:not([data-view=home]) #langs button { min-width: 38px; padding: 0 4px; } header { gap: 6px; padding-inline: 10px; } #scene > svg:first-child { height: 64%; -webkit-mask-image: linear-gradient(#000 86%, transparent); mask-image: linear-gradient(#000 86%, transparent); } body { background: var(--ink); } main { padding-inline: 10px; } #lesson, #finish { padding: 14px 12px 16px; border-radius: 28px; }
+  #controls { gap: 14px; } .side { min-width: 92px; padding: 0 12px; } #words { gap: 0 22px; } .word b { font-size: clamp(32px, 9.4vw, 54px); } .all .word b { font-size: 24px; } #mala li { width: 9px; height: 9px; margin: 0 2.5px; } .quiet { padding: 0 14px; } .big { font-size: 20px; padding-inline: 24px; min-height: 58px; }
 }
 /* While a story is told, only its words and one way past it are on screen. */
 [data-stage=story] #again, [data-stage=story] #mic { display: none; } [data-stage=story] #mala { opacity: 0; } #mala { transition: opacity .6s; }
@@ -113,5 +134,5 @@ h1 { position: fixed; inset: 9vh 0 auto; pointer-events: none; font-size: clamp(
 @media (min-aspect-ratio: 1/1) { [data-stage=story] #lesson { min-height: 132px; align-items: center; } }
 #caption span { animation: arrive .5s ease; } @keyframes arrive { from { opacity: 0; } }
 
-@media (max-height: 560px) { h1 { font-size: 60px; } #parents { margin-top: 10px; font-size: 13px; } #mic { width: 68px; height: 68px; } #caption { min-height: 1.6em; } #lesson { padding-block: 8px; } }
+@media (max-height: 560px) { h1 { font-size: 60px; } #chosen { padding-block: 8px; } #about { font-size: 16px; gap: 0; line-height: 1.3; } #parents { font-size: 12px; } #lanterns { --size: min(13vw, 26vh); } #lanterns button:nth-child(3)::before { height: 21vh !important; } #langs .full { display: none; } #langs .short { display: inline; } #mic { width: 68px; height: 68px; } #caption { min-height: 1.6em; } #lesson { padding-block: 8px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; } #scene * { transition-duration: .01s !important; transition-delay: 0s !important; } }

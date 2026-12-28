@@ -8,6 +8,7 @@ async function request(url, options) {
   return res.json();
 }
 const post = (url, wav) => request(url, { method: 'POST', headers: { 'Content-Type': 'audio/wav' }, body: wav });
+export const getMenu = () => request('/api/lessons');
 export const getLesson = (id) => request(`/api/lesson/${id}`);
 export const getTimings = (id) => request(`/audio/${id}/timings.json`);
 export const check = (id, part, wav) => post(`/api/check/${id}/${part}`, wav);
