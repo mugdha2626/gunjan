@@ -8,7 +8,7 @@ const V = { 'ा': 'A', 'ि': 'i', 'ी': 'i', 'ु': 'u', 'ू': 'u', 'ृ': '
 const I = { 'अ': 'a', 'आ': 'A', 'इ': 'i', 'ई': 'i', 'उ': 'u', 'ऊ': 'u', 'ऎ': 'e', 'ए': 'e', 'ऐ': 'e', 'ओ': 'o', 'औ': 'o' };
 export const VOWELS = new Set(['a', 'A', 'i', 'u', 'e', 'o']);
 export function sounds(text) {
-  const s = [...text.normalize('NFC')].map((c) => {
+  const s = [...text.normalize('NFC').replaceAll('ॐ', 'ओं')].map((c) => {
     const n = c.codePointAt(0);
     return n >= 0xc80 && n <= 0xcff ? String.fromCodePoint(n - 0x380) : c;
   });

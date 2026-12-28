@@ -28,12 +28,12 @@ export function align(target, heard) {
 }
 function spans(units) {
   let at = 0;
-  return units.map((unit) => { const s = sounds(unit.sa); const r = { id: unit.id, s, from: at }; at += s.length; return r; });
+  return units.map((unit) => { const s = sounds(unit.sa); const r = { id: unit.id, s, from: at, tolerate: unit.tolerate ?? [] }; at += s.length; return r; });
 }
 function judge(units, transcript) {
   const sp = spans(units), target = sp.flatMap((x) => x.s), heard = sounds(transcript);
   const { map, extra } = align(target, heard);
-  return sp.map(({ id, s, from }) => {
+  return sp.map(({ id, s, from, tolerate }) => {
     let cost = 0, gone = 0; const issues = new Set();
     s.forEach((t, k) => {
       const h = map[from + k] === null ? null : heard[map[from + k]];
@@ -51,6 +51,8 @@ function judge(units, transcript) {
       else if (t === 'a' && h === 'A') { if (!last) issues.add('short'); }
       else if (sub(t, h) >= 0.5) issues.add(VOWELS.has(t) || sibilant(t, h) ? 'sound' : 'consonant');
     });
+    // Slips Sarvam also reports for perfect chants of this word, so a child is never corrected on them.
+    for (const slip of tolerate) issues.delete(slip);
     const ratio = cost / s.length;
     return { id, missing: gone / s.length >= 0.6, different: ratio > 0.34, issues };
   });
