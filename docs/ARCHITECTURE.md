@@ -35,6 +35,7 @@ Uploads are WAV: mono, 16-bit PCM, 8 to 48 kHz, 0.3 to 30 seconds. 16 kHz keeps 
 | Request | Answer |
 | --- | --- |
 | `GET /api/health` | `{ ok: true }`. Does not call Sarvam. |
+| `GET /api/lessons` | The mantras to choose from: title, languages, and when, why and how |
 | `GET /api/lesson/:shloka` | The words, lines, meanings, story and Gannu's phrases |
 | `POST /api/check/:shloka/:part` | `{ heard, words: [{ unit, result }] }`. If nothing was heard, `words` is empty. |
 | `POST /api/ask/:shloka?lang=en` or `hi` | `{ heard: true, question, reply, audio }`, with `audio` as base64 MP3, or `{ heard: false }` |
@@ -80,6 +81,8 @@ Both counts live in memory, so a restart clears them, and two copies of the serv
 
 ## Voice and story
 
-Every spoken line is a list of beats (`src/content/voice.mjs`). A beat has a mood (pace, pitch, loudness and expressiveness for Bulbul), the words in English and Hindi, the pause after it, and optionally a gesture for Gannu (`do`) or a story picture (`show`). `npm run audio` records each beat separately, joins them with their pauses, and saves when each one starts in `public/audio/speech.json`. The lesson uses those times to change the caption, gesture and picture together.
+Every spoken line is a list of beats (`src/content/voice.mjs`). A beat has a mood (pace, pitch, loudness and expressiveness for Bulbul), the words in each language, the pause after it, and optionally a gesture for Gannu (`do`) or a story picture (`show`). `npm run audio` records each beat separately, joins them with their pauses, and saves when each one starts in `public/audio/speech.json`. The lesson uses those times to change the caption, gesture and picture together.
 
-The story's shadow puppets are in `public/js/scenes/tale.js`. The chant keeps one steady voice, because it is the model the child copies.
+Every mantra has Hindi and English. Marathi lives in `src/content/marathi` and is added only to *Vakratunda Mahakaya*. Single words are recorded, played back to Sarvam, and kept only if it hears them correctly. A unit's `tolerate` list names slips Sarvam reports even for a perfect chant, so children are not corrected on them.
+
+Each mantra's world is one file in `public/js/scenes`, and every word adds one class that changes it (`public/css/worlds.css`). Gannu (`gannu.js`), small drawings (`parts.js`) and the shadow-puppet stage (`tale.js`) are shared. The stories are in `scenes/tales`. The chant keeps one steady voice, because it is the model the child copies.

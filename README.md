@@ -1,10 +1,18 @@
 # Gunjan
 
-Gunjan teaches children aged 6 to 10 to chant a Sanskrit shloka and understand it. Gannu, a gentle elephant, chants a line. The child chants it back. Gunjan listens, finds the word that slipped, and helps with just that word. Every word comes with its meaning, and the child can ask Gannu questions aloud in English or Hindi.
+Gunjan teaches children aged 6 to 10 to chant a Sanskrit shloka and understand it. Gannu, a gentle elephant, chants a line. The child chants it back. Gunjan listens, finds the word that slipped, and helps with just that word. Every word comes with its meaning, and the child can ask Gannu questions aloud.
 
-The first shloka is *Vakratunda Mahakaya*, often said before starting something new.
+Children choose from three mantras. Each has its own story, world and meaning, and says when, why and how to chant it.
 
-> **Status:** one full lesson works, in Hindi and English. It has been tested with recorded voices, not yet with children.
+| Mantra | When | Story | Languages |
+|---|---|---|---|
+| Vakratunda Mahakaya | Before starting something new | Ganesha's race around the world | Hindi, English, Marathi |
+| Gayatri Mantra | In the morning | The proud king who became the sage Vishvamitra | Hindi, English |
+| Guru Brahma | Before studying | Aruni, who saved his teacher's field | Hindi, English |
+
+A regional language is added only where a mantra is especially loved, so nothing is recorded that won't be used.
+
+> **Status:** three full lessons work. They have been tested with recorded voices, not yet with children.
 
 ## How it listens
 
@@ -46,9 +54,14 @@ docker run --rm -p 4321:4321 --env-file .env -e HOST=0.0.0.0 gunjan
 ## Add a shloka
 
 1. Copy `src/content/shlokas/vakratunda-mahakaya.mjs` to a new file. Give it a new `id`, and fill in the words, lines, meanings, story and facts.
-2. Add it to the list in `src/content/index.mjs`.
-3. Run `npm run audio` to record it in Gannu's voice. This needs ffmpeg and uses Sarvam credits. It keeps clips that already exist, so delete a clip first if you change its words.
-4. Listen to every clip. Ask someone who knows Sanskrit to check the words and meanings.
+2. Add it to the list in `src/content/index.mjs`. For a regional language, add a file like `src/content/marathi/vakratunda-mahakaya.mjs`.
+3. Draw its world in `public/js/scenes` and its story in `public/js/scenes/tales`, and list it in `public/js/scenes/index.js`. `npm test` tells you if a picture or a translation is missing.
+4. Run `npm run audio` to record it in Gannu's voice. This needs ffmpeg and uses Sarvam credits. It keeps clips that already exist, so delete a clip first if you change its words.
+5. Listen to every clip. Ask someone who knows Sanskrit to check the words and meanings.
+
+## Where the mantras and stories come from
+
+[docs/SOURCES.md](docs/SOURCES.md) lists the texts behind each mantra, story and drawing, what we simplified for children, and how the pronunciation was checked.
 
 ## What it can't do yet
 
@@ -57,7 +70,8 @@ docker run --rm -p 4321:4321 --env-file .env -e HOST=0.0.0.0 gunjan
 - **It checks words, not music.** Melody, rhythm and pace are not judged.
 - **A Sanskrit expert has not reviewed the meanings yet.**
 - **Gannu's answers are written by AI.** Gannu is told to stay within the fixed facts, but could still make a mistake.
-- **There is one shloka so far.**
+- **The two newer mantras have had less testing.** The full scoring evaluation covers *Vakratunda Mahakaya*. The others were checked with three computer-made voices.
+- **A native speaker has not reviewed the Marathi yet.**
 
 `node eval/run.mjs` replays saved transcripts through the scoring, so you can see how it does.
 
