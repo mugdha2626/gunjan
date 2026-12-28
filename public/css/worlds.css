@@ -1,0 +1,43 @@
+/* How the river (Gayatri Mantra) and the forest (Guru Brahma) change with each word. */
+
+/* River: before sunrise */
+[data-world=gayatri-mantra] .far { fill: #2c477f; } [data-world=gayatri-mantra] .mid { fill: #1d3566; }
+.wall { fill: #41639c; transition: fill 1.5s; } .roof { fill: #27406f; transition: fill 1.5s; } .window { fill: #1d3566; transition: fill .8s; }
+.bank { fill: #2a3f74; transition: fill 2.4s; } .stair { fill: none; stroke: #3d5690; stroke-width: 6; transition: stroke 2.4s; }
+.ripple { fill: none; stroke: #7fb4d8; stroke-width: 4; stroke-linecap: round; opacity: .5; animation: ripple 4s ease-in-out var(--d) infinite alternate; } @keyframes ripple { to { transform: translateX(34px); opacity: .15; } }
+.warm, .aura, .beams, .heaven, .inner, .glitter { opacity: 0; transition: opacity 2.4s ease; }
+[data-world=gayatri-mantra] .sun { transform: translateY(330px); }
+.wisp { fill: #35528e; opacity: .55; transition: fill 2s var(--d), opacity 2s var(--d), transform 2s var(--spring) var(--d); transform: scale(.7); } .lotus { transform: scale(0); transform-origin: 0 10px; transition: transform 1s var(--spring) var(--d); } .pad { fill: #1f7a5c; }
+.ring-om { fill: none; stroke: #ffe39a; stroke-width: 7; opacity: 0; transform: scale(.05); }
+.on-om .ring-om { animation: hum 4.4s ease-out var(--d) infinite; } @keyframes hum { 0% { opacity: 0; transform: scale(.05); } 12% { opacity: .95; } 100% { opacity: 0; transform: scale(1.15); } }
+.on-bhurbhuvahsvah .window { fill: #ffcf5c; } .on-bhurbhuvahsvah .wisp { fill: #b9c6f2; opacity: .95; transform: none; } .on-bhurbhuvahsvah .heaven { opacity: 1; } .on-bhurbhuvahsvah .star { transform: scale(1.4); } .on-bhurbhuvahsvah .rays, [data-world=gayatri-mantra].on-bhurbhuvahsvah .flame, [data-world=gayatri-mantra].on-bhurbhuvahsvah .glow { opacity: 1; }
+[data-world=gayatri-mantra].on-tatsavitur .sun { transform: translateY(150px); } #scene.on-tatsavitur .early { opacity: 1; } .on-tatsavitur .glitter { opacity: .8; } .on-tatsavitur .heaven, .on-tatsavitur .stars { opacity: .35; } .on-tatsavitur .wisp { fill: #ffc7c0; }
+.glitter ellipse { fill: #ffe39a; animation: glitter 1.4s ease-in-out var(--d) infinite alternate; transform-box: fill-box; transform-origin: center; } @keyframes glitter { to { transform: scaleX(.6); } }
+.on-varenyam .lotus { transform: none; }
+[data-world=gayatri-mantra].on-bhargodevasya .sun { transform: translateY(-40px); } #scene.on-bhargodevasya .dawn, .on-bhargodevasya .warm, .on-bhargodevasya .beams, .on-bhargodevasya .aura { opacity: 1; } #scene.on-bhargodevasya .stars, #scene.on-bhargodevasya .heaven { opacity: 0; } .on-bhargodevasya .wisp { fill: #fff6df; }
+#scene.on-bhargodevasya .far { fill: #8fb59a; } #scene.on-bhargodevasya .mid { fill: #4f9a7a; } .on-bhargodevasya .wall { fill: #ffd9a0; } .on-bhargodevasya .roof { fill: #d8643f; } .on-bhargodevasya .bank { fill: #c98a5a; } .on-bhargodevasya .stair { stroke: #e6b07c; }
+.on-bhargodevasya .skin, .on-parabrahma .skin { fill: #a7a3ea; } .on-bhargodevasya .skin2, .on-parabrahma .skin2 { fill: #8d88d6; }
+.on-dhimahi .inner { opacity: 1; animation: kindle-soft 2.4s ease-in-out infinite alternate; } @keyframes kindle-soft { to { scale: 1.12; } } .on-dhimahi:not(.on-dhiyoyonah) .eye { opacity: 0; } .on-dhimahi:not(.on-dhiyoyonah) .lid { opacity: 1; }
+.bird { opacity: 0; transform: scale(.2); transition: opacity .6s var(--d), transform 1s var(--spring) var(--d); } .on-dhiyoyonah .bird { opacity: 1; transform: none; }
+.on-prachodayat .bird { transform: translate(var(--x), var(--y)); transition: transform 3.4s cubic-bezier(.3, .1, .2, 1) var(--d); } .wing { transform-origin: 4px -6px; } .on-dhiyoyonah .wing { animation: beat .5s ease-in-out infinite alternate; } @keyframes beat { to { transform: scaleY(-.5); } } .on-prachodayat .soar { animation: bob 2.4s ease-in-out infinite alternate; }
+.boat { opacity: 0; transform: translateX(-120px); transition: opacity 1s var(--d), transform 5s ease-out var(--d); } .on-prachodayat .boat { opacity: 1; transform: none; }
+
+/* Forest: rain at night */
+[data-world=guru-brahma] .far { fill: #1a4a4c; } [data-world=guru-brahma] .mid { fill: #143c40; } [data-world=guru-brahma] .ground { fill: #10312f; } .woods { fill: #123a3d; transition: fill 2.4s; }
+[data-world=guru-brahma] .leafdark { fill: #0a2527; } [data-world=guru-brahma] .leaf { fill: #17504a; }
+.storm { fill: #29474f; transition: transform 3s cubic-bezier(.5, 0, .7, .4), opacity 2.6s; } .showers { stroke: #8fc4cc; stroke-width: 4; stroke-linecap: round; opacity: .55; transition: opacity 1.8s; animation: shower .55s linear infinite; } @keyframes shower { to { transform: translate(-39px, 132px); } }
+.soil { fill: #6d4326; } .sprout, .banyan { transform: scale(0); transition: transform 1.8s var(--spring); } .bark { fill: #8a5a34; } .root { fill: none; stroke: #8a5a34; stroke-width: 7; stroke-linecap: round; } .crown1 { fill: #1f7a5c; } .crown2 { fill: #2f9a6a; } .crown3 { fill: #a4d86a; } .crown1, .crown2 { transition: fill 2s; }
+.figs circle { fill: #e8497a; transform: scale(var(--shown, 0)); transform-box: fill-box; transform-origin: center; transition: transform .8s var(--spring) var(--d); }
+.fence { fill: #d9a066; stroke: #d9a066; stroke-width: 6; opacity: 0; transform: translateY(20px); transition: opacity .8s, transform .9s var(--spring); } .godlight, .thread, .seat, .fly { opacity: 0; transition: opacity 1.8s; } .thread { fill: none; stroke: #ffe39a; stroke-width: 1.6; }
+.on-gururbrahma .sprout { transform: none; }
+.on-gururvishnuh .sprout { transform: scale(0); } .on-gururvishnuh .banyan { transform: scale(.42); } .on-gururvishnuh .fence { opacity: 1; transform: none; } .on-gururvishnuh .showers { opacity: .25; }
+.on-gururdevo .banyan { transform: scale(.8); } .on-gururdevo .godlight { opacity: 1; } .on-gururdevo .fence { opacity: 0; }
+.on-maheshvarah .storm { transform: translateX(calc(var(--way) * 900px)); opacity: 0; } #scene.on-maheshvarah .showers { opacity: 0; } #scene.on-maheshvarah .dawn { opacity: .55; } #scene.on-maheshvarah .far { fill: #3f8f7a; } #scene.on-maheshvarah .mid { fill: #2a7362; } #scene.on-maheshvarah .ground { fill: #1c5a48; } .on-maheshvarah .woods { fill: #2a6a5c; }
+#scene.on-maheshvarah .leafdark { fill: #125243; } #scene.on-maheshvarah .leaf { fill: #2f9a6a; }
+.on-guruhsakshat .banyan { transform: none; } .on-guruhsakshat .seat { opacity: 1; } [data-world=guru-brahma].on-guruhsakshat .glow, [data-world=guru-brahma].on-guruhsakshat .flame { opacity: 1; }
+.on-parabrahma .fly { opacity: 1; animation: firefly 1.8s ease-in-out var(--d) infinite alternate; } @keyframes firefly { to { transform: translate(8px, -14px); opacity: .5; } } .on-parabrahma .thread { opacity: .5; } #scene.on-parabrahma .dawn { opacity: 1; } .on-parabrahma .crown1 { fill: #3aa56a; } .on-parabrahma .crown2 { fill: #63bd6a; }
+.bead { transform: scale(0); transition: transform .7s var(--spring) var(--d); } .on-tasmaishrigurave .bead { transform: none; } .on-tasmaishrigurave .figs circle { transform: none; }
+.blessing { opacity: 0; } .blessing .fall { animation-play-state: paused; } .on-namah .blessing { opacity: 1; } .on-namah .blessing .fall { animation-play-state: running; }
+.gannu { transition: transform 1.4s ease; } .on-namah .gannu { transform: rotate(5deg); } .on-namah .head { rotate: 13deg; } .on-namah:not(.party) .eye { opacity: 0; } .on-namah:not(.party) .lid { opacity: 1; } .on-namah .bloom, .on-namah .bud { transform: none; }
+
+@media (max-aspect-ratio: 1/1) { #scene[data-world=gayatri-mantra] { background: #12305f; } #scene[data-world=gayatri-mantra].on-bhargodevasya { background: #1f7f96; } #scene[data-world=guru-brahma] { background: #10312f; } #scene[data-world=guru-brahma].on-maheshvarah { background: #1c5a48; } }
