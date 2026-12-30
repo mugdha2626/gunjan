@@ -2,6 +2,8 @@
 
 **A mantra teacher for children that really listens.** Gannu the elephant tells a story, chants a line, and hears the child chant it back. If one word slips, he helps with just that word. And with every word the child gets right, the world on screen comes alive.
 
+**[Try Gunjan live](https://gunjan-ashen.vercel.app)** or **[watch the demo video](https://youtu.be/QMxEqjngTKo)** (under 2 minutes).
+
 ![A dark river turns into a golden sunrise, one chanted word at a time](docs/images/sunrise.gif)
 
 *The Gayatri Mantra is a prayer to the rising sun. So in Gunjan, the child's chanting makes the sun rise.*
@@ -96,6 +98,8 @@ docker run --rm -p 4321:4321 --env-file .env -e HOST=0.0.0.0 gunjan
 
 [.env.example](.env.example) explains every setting, including the daily limit that protects your credits. When you host it, use HTTPS, because browsers only allow the microphone on secure pages.
 
+The live site runs on Vercel. To host your own copy there, run `npx vercel env add SARVAM_API_KEY`, then `npx vercel deploy --prod`.
+
 ## For parents
 
 - **Recordings aren't saved.** Gunjan's server keeps a child's voice in memory only while checking it.
@@ -112,6 +116,7 @@ One small Node.js server and plain JavaScript in the browser, with **no dependen
 | `src/scoring` | Turning speech into sounds, and finding slips |
 | `src/sarvam` | The Sarvam client |
 | `src/server` | The web server and its limits |
+| `api` | Runs the same server on Vercel |
 | `public` | The app: lessons, scenes, puppets and recorded voice |
 | `scripts`, `eval` | Recording the voice, and measuring the scoring |
 
