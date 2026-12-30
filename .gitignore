@@ -3,3 +3,5 @@ node_modules/
 samples/
 .DS_Store
 .claude/
+.vercel
+.env.local
